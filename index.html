@@ -1,301 +1,146 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DroidCup 2027 | Humanoid Robot Competition in Thailand</title>
-<meta name="description" content="DroidCup is Thailand’s first full-fledged humanoid robot competition, coming in 2027. By the Technology and Innovation Junior Developers Association (TIJDA).">
+<title>สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน. TIJDA)</title>
+<meta name="description" content="สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.) สนับสนุนให้เยาวชนได้พัฒนาความรู้ ทักษะ และประสบการณ์ จนเป็นนักพัฒนาเทคโนโลยีและนวัตกรรมด้วยตนเอง">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-<meta name="author" content="Technology and Innovation Junior Developers Association (TIJDA)">
 <meta name="theme-color" content="#ffffff">
-<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
-
-<!-- Link previews: Facebook, LINE, X, Discord -->
+<link rel="canonical" href="https://www.tijda.org/">
+<link rel="alternate" hreflang="th" href="https://www.tijda.org/">
+<link rel="alternate" hreflang="en" href="https://www.tijda.org/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.tijda.org/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="DroidCup">
-<meta property="og:title" content="DroidCup 2027 | Coming soon">
-<meta property="og:description" content="Thailand’s first full-fledged humanoid robot competition | การแข่งขันหุ่นยนต์ฮิวแมนนอยด์เต็มรูปแบบครั้งแรกในประเทศไทย">
-<meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="th_TH">
-<meta name="twitter:card" content="summary_large_image">
-<meta property="og:url" content="https://droidcup.org/">
-<meta property="og:image" content="https://droidcup.org/img/og-image.jpg">
+<meta property="og:site_name" content="สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม">
+<meta property="og:title" content="สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน. TIJDA)">
+<meta property="og:description" content="สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.) สนับสนุนให้เยาวชนได้พัฒนาความรู้ ทักษะ และประสบการณ์ จนเป็นนักพัฒนาเทคโนโลยีและนวัตกรรมด้วยตนเอง">
+<meta property="og:url" content="https://www.tijda.org/">
+<meta property="og:image" content="https://www.tijda.org/img/og-th.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DroidCup, coming soon 2027">
-
-<!-- Facts for search engines and AI. Add an Event entry once the date and venue are announced. -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://droidcup.org/#tijda",
-      "name": "Technology and Innovation Junior Developers Association",
-      "alternateName": ["TIJDA", "สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม", "สยทน."]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://droidcup.org/#website",
-      "url": "https://droidcup.org/",
-      "name": "DroidCup",
-      "alternateName": "DroidCup 2027",
-      "inLanguage": ["en", "th"],
-      "publisher": { "@id": "https://droidcup.org/#tijda" }
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://droidcup.org/#webpage",
-      "url": "https://droidcup.org/",
-      "name": "DroidCup 2027",
-      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://droidcup.org/img/og-image.jpg" },
-      "isPartOf": { "@id": "https://droidcup.org/#website" },
-      "inLanguage": ["en", "th"],
-      "description": "DroidCup is Thailand’s first full-fledged humanoid robot competition, coming in 2027. DroidCup คือการแข่งขันหุ่นยนต์ฮิวแมนนอยด์เต็มรูปแบบครั้งแรกในประเทศไทย พบกันปี 2027",
-      "about": {
-        "@type": "Thing",
-        "name": "DroidCup",
-        "description": "A humanoid robot competition in Thailand, planned for 2027"
-      }
-    }
-  ]
-}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;1,700&display=swap">
-
-<script>
-  // Runs before first paint so the page never flashes the wrong language.
-  // Order: ?lang=en in the URL, then the visitor's last choice, then English.
-  (function () {
-    var lang = new URLSearchParams(location.search).get('lang');
-    if (lang !== 'th' && lang !== 'en') {
-      try { lang = localStorage.getItem('droidcup-language'); } catch (e) {}
-    }
-    document.documentElement.lang = lang === 'th' ? 'th' : 'en';
-
-    // Tell Google that / is the English page and /?lang=th the Thai one.
-    var home = 'https://droidcup.org/';
-    var thai = home + '?lang=th';
-    function link(rel, href, hreflang) {
-      var el = document.createElement('link');
-      el.rel = rel;
-      el.href = href;
-      if (hreflang) el.hreflang = hreflang;
-      document.head.appendChild(el);
-    }
-    link('canonical', new URLSearchParams(location.search).get('lang') === 'th' ? thai : home);
-    link('alternate', home, 'en');
-    link('alternate', thai, 'th');
-    link('alternate', home, 'x-default');
-  })();
-</script>
-
-<style>
-  :root {
-    --red: #a00a1e;
-    --ink: #15161a;
-    --muted: #5c5e66;
-    --paper: #ffffff; /* must stay pure white: the logo GIF sits on it */
-    --gutter: clamp(20px, 5vw, 80px);
-    --reel-height: max(42vh, 26vw); /* 26vw keeps four photos wider than any screen */
-    --reel-time: 60s;               /* one full loop; higher is slower */
-  }
-
-  * { box-sizing: border-box; margin: 0; }
-
-  body {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-    min-height: 100svh;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: "Chakra Petch", "Leelawadee UI", Tahoma, sans-serif;
-    font-size: 1.125rem;
-    line-height: 1.6;
-  }
-
-  /* Both languages live in the HTML; only the active one is shown. */
-  html[lang="th"] body [lang="en"]:not(button),
-  html[lang="en"] body [lang="th"]:not(button) { display: none; }
-
-  button {
-    min-width: 44px;
-    min-height: 44px;
-    padding: 0 12px;
-    border: 0;
-    background: none;
-    color: var(--muted);
-    font: inherit;
-    font-size: 1rem;
-    cursor: pointer;
-  }
-  button:hover { color: var(--ink); }
-  button:focus-visible { outline: 2px solid var(--red); outline-offset: -2px; }
-
-  .bar, footer {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 12px var(--gutter);
-  }
-
-  .logo { display: block; width: clamp(182px, 18.15vw, 254px); height: auto; margin-bottom: clamp(16px, 2.6vw, 38px); }
-
-  .lang { display: flex; gap: 4px; margin: 0 -12px 0 auto; }
-  .lang button[aria-pressed="true"] {
-    color: var(--red);
-    font-weight: 600;
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 6px;
-  }
-
-  main { display: flex; flex: 1; flex-direction: column; }
-
-  .notice {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 32px var(--gutter) 40px;
-    text-align: center;
-  }
-  h1 { display: flex; flex-direction: column; align-items: center; font-size: 1em; }
-  .when {
-    color: var(--red);
-    font-size: clamp(1.575rem, 4.41vw, 3.78rem);
-    font-style: italic;
-    font-weight: 700;
-    line-height: 1.3;
-  }
-  .what { margin-top: 8px; font-size: clamp(1.125rem, 1.9vw, 1.625rem); text-wrap: balance; }
-  .what b { display: inline-block; font-weight: 400; } /* keeps a phrase on one line */
-
-  .reel { overflow: hidden; }
-  .track { display: flex; width: max-content; animation: flow var(--reel-time) linear infinite; }
-  .set { display: flex; }
-  .set img {
-    display: block;
-    height: var(--reel-height);
-    aspect-ratio: 16 / 9;
-    margin-right: 8px;
-    object-fit: cover;
-    background: #e6e6e8;
-  }
-  .reel.paused .track { animation-play-state: paused; }
-  @keyframes flow { to { transform: translateX(-50%); } }
-
-  footer { gap: 24px; color: var(--muted); font-size: 1rem; }
-  #pause { flex: none; margin-right: -12px; }
-
-  /* Visitors who turn off motion get a strip they can swipe instead. */
-  @media (prefers-reduced-motion: reduce) {
-    .reel { overflow-x: auto; }
-    .track { animation: none; }
-    .set[aria-hidden], #pause { display: none; }
-  }
-</style>
+<meta property="og:image:alt" content="สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม">
+<meta property="og:locale" content="th_TH">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="css/fonts/anuphan-thai-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NGO","@id":"https://www.tijda.org/#organization","name":"สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม","alternateName":["สยทน.","Technology and Innovation Junior Developers Association","TIJDA"],"url":"https://www.tijda.org/","description":"สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.) จัดตั้งขึ้นเพื่อเป็นแหล่งรวมตัวของผู้ที่สนใจ ผู้เชี่ยวชาญ นักการศึกษา และเยาวชนเพื่อยกระดับมาตรฐานความสามารถของเยาวชนด้านเทคโนโลยีและนวัตกรรมให้ก้าวสู่ระดับที่สูงขึ้น","logo":"https://www.tijda.org/img/logo-th-light.gif","image":"https://www.tijda.org/img/og-th.png","email":"tijda.org@gmail.com","telephone":"+66823424267","address":{"@type":"PostalAddress","streetAddress":"65/16 ม.6 ต.สัมปทวน อ.นครชัยศรี จ.นครปฐม","addressCountry":"TH"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"tijda.org@gmail.com","telephone":"+66823424267","availableLanguage":["th","en"]},"member":[{"@type":"Person","name":"ร้อยเอก ดร.ชัชรินทร์ เลิศยศบดินทร์","jobTitle":"นายกสมาคม","image":"https://www.tijda.org/img/committee/%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%84%E0%B8%A1.jpeg"},{"@type":"Person","name":"นายรวิกร กลับประสิทธิ์","jobTitle":"อุปนายก","image":"https://www.tijda.org/img/committee/%E0%B8%AD%E0%B8%B8%E0%B8%9B%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81.jpeg"},{"@type":"Person","name":"นายภูษณะ ตัวประโคน","jobTitle":"นายทะเบียน","image":"https://www.tijda.org/img/committee/%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%99.jpeg"},{"@type":"Person","name":"นายพัชรพล เลิศวิริยจิตต์","jobTitle":"เหรัญญิก","image":"https://www.tijda.org/img/committee/%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B4%E0%B8%81.jpeg"},{"@type":"Person","name":"นายบุลเสฏฐ์ ปิยะศิรชูโชติ","jobTitle":"เลขานุการ","image":"https://www.tijda.org/img/committee/%E0%B9%80%E0%B8%A5%E0%B8%82%E0%B8%B2%E0%B8%99%E0%B8%B8%E0%B8%81%E0%B8%B2%E0%B8%A3.jpeg"}]},{"@type":"WebSite","@id":"https://www.tijda.org/#website","url":"https://www.tijda.org/","name":"สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม","alternateName":["สยทน.","Technology and Innovation Junior Developers Association","TIJDA"],"inLanguage":["th","en"],"publisher":{"@id":"https://www.tijda.org/#organization"}},{"@type":"WebPage","@id":"https://www.tijda.org/#webpage","url":"https://www.tijda.org/","name":"สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน. TIJDA)","description":"สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.) สนับสนุนให้เยาวชนได้พัฒนาความรู้ ทักษะ และประสบการณ์ จนเป็นนักพัฒนาเทคโนโลยีและนวัตกรรมด้วยตนเอง","inLanguage":"th","isPartOf":{"@id":"https://www.tijda.org/#website"},"about":{"@id":"https://www.tijda.org/#organization"}}]}</script>
 </head>
-
-<body>
-  <header class="bar">
-    <div class="lang" role="group" aria-label="ภาษา / Language">
-      <button type="button" lang="en" data-set-lang="en" aria-label="English">EN</button>
-      <button type="button" lang="th" data-set-lang="th" aria-label="ภาษาไทย">TH</button>
+<body data-page="home" data-base="">
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="img/logo-th-light.gif" alt="สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม"></a>
+    <nav id="nav" aria-label="เมนู"><ul>
+<li><a href="./" aria-current="page">หน้าแรก</a></li>
+<li><a href="about.html">เกี่ยวกับเรา</a></li>
+<li><a href="activities.html">กิจกรรม</a></li>
+<li><a href="membership.html">สมัครสมาชิก</a></li>
+<li><a href="news.html">ประกาศ</a></li>
+<li><a href="contact.html">ติดต่อ</a></li>
+</ul></nav>
+    <div class="lang"><a href="./" lang="th" hreflang="th" aria-label="ภาษาไทย" aria-current="true">TH</a><a href="en/" lang="en" hreflang="en" aria-label="English">EN</a></div>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">เมนู</button>
+  </div>
+</header>
+<main id="main">
+  <div class="head home">
+    <div class="wrap">
+      <div>
+        <h1>สร้างคนที่สร้างนวัตกรรม</h1>
+        <p class="lead">สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.) สนับสนุนให้เยาวชนได้พัฒนาความรู้ ทักษะ และประสบการณ์ จนเป็นนักพัฒนาเทคโนโลยีและนวัตกรรมด้วยตนเอง</p>
+        <p><strong><a href="membership.html">สมัครสมาชิก</a></strong> <a href="about.html">รู้จักสมาคม</a></p>
+      </div>
+      <div data-shapes="robot code rocket"><svg class="fig" viewBox="20 20 360 360" aria-hidden="true"><linearGradient id="gradient-3" gradientUnits="userSpaceOnUse" x1="30" y1="60" x2="370" y2="340"><stop offset="0" stop-color="#ffb81c"/><stop offset="0.22" stop-color="#ff7a1a"/><stop offset="0.4" stop-color="#ff2f77"/><stop offset="0.56" stop-color="#c026d3"/><stop offset="0.72" stop-color="#6d2be8"/><stop offset="0.88" stop-color="#3b82f0"/><stop offset="1" stop-color="#22cfc6"/></linearGradient><g stroke="url(#gradient-3)" stroke-width="40"><line x1="90" y1="125" x2="310.01" y2="125"/><line x1="90" y1="125" x2="90.01" y2="275"/><line x1="310" y1="125" x2="310.01" y2="275"/><line x1="90" y1="275" x2="310.01" y2="275"/><line x1="160" y1="200" x2="160.01" y2="200"/><line x1="240" y1="200" x2="240.01" y2="200"/><line x1="200" y1="125" x2="200.01" y2="50"/><line x1="145" y1="345" x2="255.01" y2="345"/></g></svg></div>
     </div>
-  </header>
-
-  <main>
-    <section class="notice">
-      <h1>
-        <img class="logo" src="img/droidcup-logo.gif" width="1162" height="206" alt="DroidCup">
-        <span class="when">
-          <span lang="th">เร็ว ๆ นี้ 2027</span>
-          <span lang="en">Coming soon 2027</span>
-        </span>
-      </h1>
-      <p class="what">
-        <span lang="th"><b>การแข่งขันหุ่นยนต์ฮิวแมนนอยด์เต็มรูปแบบ</b><b>ครั้งแรกในประเทศไทย</b></span>
-        <span lang="en">Thailand’s first full-fledged humanoid robot competition</span>
-      </p>
-    </section>
-
-    <!-- Add or remove photos here; the script copies the set to make the loop seamless. -->
-    <div class="reel">
-      <div class="track">
-        <div class="set">
-          <img src="img/sumo.jpg" data-th="หุ่นยนต์ฮิวแมนนอยด์สองตัวเผชิญหน้ากันบนเวทีซูโม่" data-en="Two humanoid robots facing each other in a sumo ring" alt="Two humanoid robots facing each other in a sumo ring">
-          <img src="img/lab-hu.jpeg" data-th="ห้องแล็บที่มีหุ่นยนต์ฮิวแมนนอยด์หลายขนาดและทีมงานกำลังทำงาน" data-en="A lab with humanoid robots of many sizes and people at work" alt="A lab with humanoid robots of many sizes and people at work">
-          <img src="img/soccer.jpg" data-th="หุ่นยนต์ฮิวแมนนอยด์สามตัวบนสนามฟุตบอล" data-en="Three humanoid robots on a soccer field" alt="Three humanoid robots on a soccer field">
-          <img src="img/stand-hu-web.jpg" data-th="หุ่นยนต์ฮิวแมนนอยด์สี่ตัวยืนเรียงกันบนโต๊ะ" data-en="Four humanoid robots standing in a row on a table" alt="Four humanoid robots standing in a row on a table">
+  </div>
+  <section class="sec wide" id="audiences">
+    <div class="wrap">
+      <div class="side"><h2>สมาคมทำงานร่วมกับใคร</h2></div>
+      <div class="body cols">
+        <div>
+          <h3>เยาวชน</h3>
+          <p>สมาคมจัดพื้นที่ให้ได้เรียนรู้ ทดลอง และสร้างผลงานเทคโนโลยีของตนเอง โดยไม่จำเป็นต้องมีพื้นฐานมาก่อน</p>
+<p><a href="activities.html">ดูกิจกรรม</a></p>
+        </div>
+        <div>
+          <h3>ผู้ปกครองและโรงเรียน</h3>
+          <p>สมาคมช่วยบ่มเพาะเยาวชนที่อยู่ในความดูแลของครอบครัวและโรงเรียน ให้มีศักยภาพสูงขึ้นทั้งด้านความรู้ ทักษะ และประสบการณ์</p>
+<p><a href="membership.html">ดูประเภทสมาชิก</a></p>
+        </div>
+        <div>
+          <h3>หน่วยงานและผู้สนับสนุน</h3>
+          <p>สมาคมประสานความร่วมมือกับภาครัฐ ภาคเอกชน ชุมชน และสถาบันการศึกษา ทั้งในและต่างประเทศ</p>
+<p><a href="contact.html">ติดต่อเรื่องความร่วมมือ</a></p>
         </div>
       </div>
     </div>
-
-    <!-- Future sections (about, categories, schedule, registration) go here.
-         Write each text twice: <span lang="th">…</span><span lang="en">…</span> -->
-  </main>
-
-  <footer>
-    <p>
-      <span lang="th">© สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.)</span>
-      <span lang="en">© Technology and Innovation Junior Developers Association (TIJDA)</span>
-    </p>
-    <button type="button" id="pause"></button>
-  </footer>
-
-  <script>
-    (function () {
-      var root = document.documentElement;
-      var buttons = document.querySelectorAll('[data-set-lang]');
-      var reel = document.querySelector('.reel');
-      var set = reel.querySelector('.set');
-      var pause = document.getElementById('pause');
-      var description = document.querySelector('meta[name="description"]');
-      var text = {
-        th: { title: 'DroidCup 2027 | การแข่งขันหุ่นยนต์ฮิวแมนนอยด์ในประเทศไทย', description: 'DroidCup การแข่งขันหุ่นยนต์ฮิวแมนนอยด์เต็มรูปแบบครั้งแรกในประเทศไทย พบกันปี 2027 โดยสมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.)', pause: 'หยุดภาพ', play: 'เล่นภาพ' },
-        en: { title: document.title, description: description.content, pause: 'Pause photos', play: 'Play photos' }
-      };
-
-      // Second copy of the photos: when the first has scrolled past, the loop restarts unseen.
-      var copy = set.cloneNode(true);
-      copy.setAttribute('aria-hidden', 'true');
-      set.after(copy);
-
-      function labelPause() {
-        pause.textContent = text[root.lang][reel.classList.contains('paused') ? 'play' : 'pause'];
-      }
-
-      function show(lang) {
-        root.lang = lang;
-        document.title = text[lang].title;
-        description.content = text[lang].description;
-        set.querySelectorAll('img').forEach(function (img) { img.alt = img.dataset[lang]; });
-        buttons.forEach(function (b) {
-          b.setAttribute('aria-pressed', String(b.dataset.setLang === lang));
-        });
-        labelPause();
-      }
-
-      buttons.forEach(function (b) {
-        b.addEventListener('click', function () {
-          show(b.dataset.setLang);
-          try { localStorage.setItem('droidcup-language', b.dataset.setLang); } catch (e) {}
-        });
-      });
-
-      pause.addEventListener('click', function () {
-        reel.classList.toggle('paused');
-        labelPause();
-      });
-
-      show(root.lang);
-    })();
-  </script>
+  </section>
+  <section class="sec tint" id="objectives">
+    <div class="wrap">
+      <div class="side"><h2>วัตถุประสงค์ของสมาคม</h2></div>
+      <div class="body rows">
+        <div>
+          <h3>พัฒนาเยาวชน</h3>
+          <p>ส่งเสริมและสนับสนุนให้เยาวชนได้พัฒนาความรู้ ทักษะ และประสบการณ์ในการเป็นนักพัฒนาเทคโนโลยีและนวัตกรรม</p>
+        </div>
+        <div>
+          <h3>สร้างเครือข่ายความร่วมมือ</h3>
+          <p>ประสานความร่วมมือกับภาครัฐ ภาคเอกชน องค์กรชุมชน และสถาบันการศึกษา ทั้งภายในประเทศและต่างประเทศ เพื่อการพัฒนาเยาวชน</p>
+        </div>
+        <div>
+          <h3>วิจัยและเผยแพร่</h3>
+          <p>ส่งเสริมการวิจัย พัฒนา และเผยแพร่สื่อ หลักสูตร หรืออุปกรณ์ที่เป็นประโยชน์ต่อการพัฒนาเยาวชน</p>
+        </div>
+        <div>
+          <h3>ทำประโยชน์เพื่อสังคม</h3>
+          <p>ดำเนินกิจกรรมเพื่อสาธารณประโยชน์ หรือร่วมมือกับองค์กรการกุศลอื่น โดยไม่แสวงหากำไรและไม่เกี่ยวข้องกับการเมือง</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="activities-latest">
+    <div class="wrap">
+      <div class="side"><h2>กิจกรรม</h2></div>
+      <div class="body">
+        <article class="post">
+          <div><svg class="fig" viewBox="20 20 360 360" aria-hidden="true"><linearGradient id="gradient-1" gradientUnits="userSpaceOnUse" x1="30" y1="60" x2="370" y2="340"><stop offset="0" stop-color="#ffb81c"/><stop offset="0.22" stop-color="#ff7a1a"/><stop offset="0.4" stop-color="#ff2f77"/><stop offset="0.56" stop-color="#c026d3"/><stop offset="0.72" stop-color="#6d2be8"/><stop offset="0.88" stop-color="#3b82f0"/><stop offset="1" stop-color="#22cfc6"/></linearGradient><g stroke="url(#gradient-1)" stroke-width="40"><line x1="130" y1="95" x2="50.01" y2="185"/><line x1="50" y1="185" x2="130.01" y2="275"/><line x1="225" y1="70" x2="175.01" y2="300"/><line x1="270" y1="95" x2="350.01" y2="185"/><line x1="350" y1="185" x2="270.01" y2="275"/><line x1="90" y1="355" x2="170.01" y2="355"/><line x1="232" y1="355" x2="255.01" y2="355"/><line x1="315" y1="355" x2="315.01" y2="355"/></g></svg></div>
+          <div><h3>กิจกรรมการฝึกอบรมด้านเทคโนโลยีและนวัตกรรม</h3><p>เยาวชนได้พัฒนาความรู้และทักษะผ่านการลงมือปฏิบัติจริง ตั้งแต่ระดับพื้นฐานไปจนถึงการสร้างผลงานของตนเอง</p></div>
+        </article>
+        <article class="post">
+          <div><svg class="fig" viewBox="20 20 360 360" aria-hidden="true"><linearGradient id="gradient-2" gradientUnits="userSpaceOnUse" x1="30" y1="60" x2="370" y2="340"><stop offset="0" stop-color="#ffb81c"/><stop offset="0.22" stop-color="#ff7a1a"/><stop offset="0.4" stop-color="#ff2f77"/><stop offset="0.56" stop-color="#c026d3"/><stop offset="0.72" stop-color="#6d2be8"/><stop offset="0.88" stop-color="#3b82f0"/><stop offset="1" stop-color="#22cfc6"/></linearGradient><g stroke="url(#gradient-2)" stroke-width="40"><line x1="110" y1="70" x2="290.01" y2="70"/><line x1="110" y1="70" x2="145.01" y2="210"/><line x1="290" y1="70" x2="255.01" y2="210"/><line x1="145" y1="210" x2="255.01" y2="210"/><line x1="50" y1="95" x2="75.01" y2="165"/><line x1="350" y1="95" x2="325.01" y2="165"/><line x1="200" y1="210" x2="200.01" y2="310"/><line x1="130" y1="345" x2="270.01" y2="345"/></g></svg></div>
+          <div><h3>กิจกรรมการประกวดแข่งขันด้านเทคโนโลยีและนวัตกรรม</h3><p>เยาวชนได้นำความรู้มาสร้างผลงานเพื่อแก้โจทย์ ฝึกการทำงานเป็นทีม และนำเสนอผลงานของตนเองต่อผู้อื่น</p></div>
+        </article>
+<p><a href="activities.html">ดูกิจกรรมทั้งหมด</a></p></div>
+    </div>
+  </section>
+  <section class="sec" id="news-latest">
+    <div class="wrap">
+      <div class="side"><h2>ประกาศล่าสุด</h2></div>
+      <div class="body"><p>ขณะนี้ยังไม่มีประกาศ</p>
+<p><a href="news.html">ดูประกาศทั้งหมด</a></p></div>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="logo"><img src="img/logo-th-dark.gif" alt="" loading="lazy"></div>
+    <div><p><strong>สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม</strong></p>
+<p>Technology and Innovation Junior Developers Association (TIJDA)</p></div>
+    <ul>
+<li><a href="./">หน้าแรก</a></li>
+<li><a href="about.html">เกี่ยวกับเรา</a></li>
+<li><a href="activities.html">กิจกรรม</a></li>
+<li><a href="membership.html">สมัครสมาชิก</a></li>
+<li><a href="news.html">ประกาศ</a></li>
+<li><a href="contact.html">ติดต่อ</a></li>
+</ul>
+  </div>
+</footer>
+<script src="js/shapes.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,33 @@
+# สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.) / Technology and Innovation Junior Developers Association (TIJDA)
+
+> สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.) จัดตั้งขึ้นเพื่อเป็นแหล่งรวมตัวของผู้ที่สนใจ ผู้เชี่ยวชาญ นักการศึกษา และเยาวชนเพื่อยกระดับมาตรฐานความสามารถของเยาวชนด้านเทคโนโลยีและนวัตกรรมให้ก้าวสู่ระดับที่สูงขึ้น
+>
+> The Technology and Innovation Junior Developers Association (TIJDA) was established to bring together enthusiasts, experts, educators and young people, and to raise the standard of young people's abilities in technology and innovation to a higher level.
+
+- Website: https://www.tijda.org/
+- Email: tijda.org@gmail.com
+- Telephone: +66823424267
+- ที่ตั้งสำนักงาน: 65/16 ม.6 ต.สัมปทวน อ.นครชัยศรี จ.นครปฐม
+- Office: 65/16 Moo 6, Sampathuan Subdistrict, Nakhon Chai Si District, Nakhon Pathom, Thailand
+
+## หน้าเว็บภาษาไทย
+
+- [สร้างคนที่สร้างนวัตกรรม](https://www.tijda.org/): สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.) สนับสนุนให้เยาวชนได้พัฒนาความรู้ ทักษะ และประสบการณ์ จนเป็นนักพัฒนาเทคโนโลยีและนวัตกรรมด้วยตนเอง
+- [เกี่ยวกับสมาคม](https://www.tijda.org/about.html): สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.) จัดตั้งขึ้นเพื่อเป็นแหล่งรวมตัวของผู้ที่สนใจ ผู้เชี่ยวชาญ นักการศึกษา และเยาวชนเพื่อยกระดับมาตรฐานความสามารถของเยาวชนด้านเทคโนโลยีและนวัตกรรมให้ก้าวสู่ระดับที่สูงขึ้น
+- [กิจกรรม](https://www.tijda.org/activities.html): สมาคมร่วมกับหน่วยงานภาคีจัดกิจกรรมที่เปิดโอกาสให้เยาวชนได้เรียนรู้จากการลงมือทำจริง
+- [สมัครสมาชิก](https://www.tijda.org/membership.html): สมาคมเปิดรับสมัครสมาชิกสำหรับผู้สนใจร่วมภารกิจเพื่อพัฒนาเยาวชนด้านเทคโนโลยีและนวัตกรรมไปด้วยกัน
+- [ประกาศ](https://www.tijda.org/news.html): รายชื่อผู้สมัครสมาชิกที่อยู่ระหว่างประกาศ และข่าวจากสมาคม
+- [ติดต่อสมาคม](https://www.tijda.org/contact.html): สอบถามเรื่องการสมัครสมาชิก กิจกรรมสำหรับเยาวชน หรือความร่วมมือกับสมาคม
+
+## English pages
+
+- [Building the people who build innovation](https://www.tijda.org/en/): The Technology and Innovation Junior Developers Association (TIJDA) helps young people in Thailand gain the knowledge, skills and experience to become developers in their own right.
+- [About the association](https://www.tijda.org/en/about.html): The Technology and Innovation Junior Developers Association (TIJDA) was established to bring together enthusiasts, experts, educators and young people, and to raise the standard of young people's abilities in technology and innovation to a higher level.
+- [Activities](https://www.tijda.org/en/activities.html): Together with partner organisations, the association runs activities that let young people learn through real hands-on work.
+- [Membership](https://www.tijda.org/en/membership.html): Membership is open to anyone who wants to join our mission of developing young people in technology and innovation together.
+- [Notices](https://www.tijda.org/en/news.html): Membership applicants currently under notice, and news from the association.
+- [Contact us](https://www.tijda.org/en/contact.html): Ask about membership, youth activities or working with the association.
+
+## Optional
+
+- [Full text of every page](https://www.tijda.org/llms-full.txt)
