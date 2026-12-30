@@ -12,25 +12,25 @@ lead: First committee (2027-2031)
 
 President
 
-### Mr. Rawikon Klapprasit
+### Mr. Rawikorn Klabprasit
 
 ![](img/committee/อุปนายก.jpeg)
 
 Vice President
 
-### Mr. Phusana Tuaprakhon
+### Mr. Pusana Touprakhon
 
 ![](img/committee/นายทะเบียน.jpeg)
 
 Registrar
 
-### Mr. Phatcharaphon Loetwiriyachit
+### Mr. Patcharapol Lertviriyachit
 
 ![](img/committee/เหรัญญิก.jpeg)
 
 Treasurer
 
-### Mr. Bunlaset Piyasirachuchot
+### Mr. Bulasate Piyasirachuchot
 
 ![](img/committee/เลขานุการ.jpeg)
 

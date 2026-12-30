@@ -1,7 +1,7 @@
 ---
 id: applicants
 title: Membership applicants
-lead: Member list for the year 2027
+lead: Membership applicants for the year 2027
 ---
 There are no applicants under notice at the moment.
 

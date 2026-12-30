@@ -215,7 +215,7 @@ URL: https://www.tijda.org/membership.html
 
 ### รายชื่อผู้สมัครสมาชิก
 
-รายชื่อสมาชิก ประจำปี พ.ศ. 2570
+รายชื่อผู้สมัครสมาชิก ประจำปี พ.ศ. 2570
 
 ขณะนี้ไม่มีรายชื่อผู้สมัครที่อยู่ระหว่างประกาศ
 
@@ -349,19 +349,19 @@ First committee (2027-2031)
 
 President
 
-#### Mr. Rawikon Klapprasit
+#### Mr. Rawikorn Klabprasit
 
 Vice President
 
-#### Mr. Phusana Tuaprakhon
+#### Mr. Pusana Touprakhon
 
 Registrar
 
-#### Mr. Phatcharaphon Loetwiriyachit
+#### Mr. Patcharapol Lertviriyachit
 
 Treasurer
 
-#### Mr. Bunlaset Piyasirachuchot
+#### Mr. Bulasate Piyasirachuchot
 
 Secretary
 
@@ -458,7 +458,7 @@ Membership applicants currently under notice, and news from the association.
 
 ### Membership applicants
 
-Member list for the year 2027
+Membership applicants for the year 2027
 
 There are no applicants under notice at the moment.
 
