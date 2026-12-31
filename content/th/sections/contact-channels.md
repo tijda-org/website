@@ -10,6 +10,10 @@ title: ช่องทางติดต่อ
 
 [082-342-4267](tel:+66823424267)
 
+### Facebook
+
+[เพจทางการของสมาคม](https://www.facebook.com/tijda2027)
+
 ### LINE OpenChat
 
 [เข้าร่วม OpenChat “TIJDA”](https://line.me/ti/g2/_3nA9PPIqDbrV9ak0yckzLw__GXYtyqULLLoyw?utm_source=invitation&utm_medium=link_copy&utm_campaign=default)

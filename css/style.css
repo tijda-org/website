@@ -414,7 +414,7 @@ p > strong > a:hover {
   width: 130px;
 }
 /* โลโก้กิจกรรม: แสดงไฟล์เต็มรูป 1:1 */
-.post .event-logo {
+.event-logo {
   display: block;
   width: 200px;
   aspect-ratio: 1;
@@ -461,6 +461,187 @@ th {
   aspect-ratio: 2;
   border: 1px solid var(--line);
   border-radius: 14px;
+}
+
+/* โลโก้ที่ใช้แทนรูปแถบสีในหัวหน้าเพจ */
+.inner .wrap:has(.page-logo) {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 380px);
+}
+.page-logo img {
+  display: block;
+  width: 100%;
+}
+@media (max-width: 720px) {
+  .inner .wrap:has(.page-logo) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .page-logo {
+    width: 220px;
+    grid-row: 1;
+  }
+}
+
+/* หัวข้อที่ซ่อนและขยายได้ */
+.folds details {
+  border-bottom: 1px solid var(--line);
+}
+.folds details:first-child {
+  border-top: 1px solid var(--line);
+}
+.folds summary,
+.fold > details > summary {
+  position: relative;
+  padding: 18px 52px 18px 0;
+  cursor: pointer;
+  list-style: none;
+}
+.folds summary::-webkit-details-marker,
+.fold > details > summary::-webkit-details-marker {
+  display: none;
+}
+.folds summary:hover h3,
+.folds details[open] h3 {
+  color: var(--action);
+}
+.folds summary::before,
+.folds summary::after,
+.fold > details > summary::before,
+.fold > details > summary::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  width: 24px;
+  height: 7px;
+  margin-top: -3px;
+  border-radius: 99px;
+  background: var(--orange);
+  mix-blend-mode: multiply;
+}
+.folds summary::after,
+.fold > details > summary::after {
+  background: var(--pink);
+  transform: rotate(90deg);
+}
+.folds details[open] summary::after,
+.fold > details[open] > summary::after {
+  transform: none;
+}
+.folds details > div {
+  padding-bottom: 28px;
+}
+.folds details > div > :first-child {
+  margin-top: 0;
+}
+.folds h4 {
+  margin: 28px 0 0;
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+.folds li + li {
+  margin-top: 6px;
+}
+.folds table {
+  min-width: 0;
+}
+/* ทั้งส่วนที่ซ่อนและแสดงได้ */
+.sec.fold {
+  padding-block: 0;
+}
+.sec.fold > .wrap {
+  display: block;
+}
+.fold > details > summary {
+  padding-block: clamp(24px, 3vw, 36px);
+}
+.fold > details > summary::before,
+.fold > details > summary::after {
+  width: 34px;
+  height: 10px;
+  margin-top: -5px;
+  right: 1px;
+}
+.fold > details > summary p {
+  color: var(--soft);
+}
+.fold > details > summary:hover h2,
+.fold > details[open] > summary h2 {
+  color: var(--action);
+}
+.fold > details > .body {
+  padding-bottom: clamp(36px, 5vw, 64px);
+}
+.fold .folds details > div {
+  max-width: 860px;
+}
+
+/* รูปย่อที่ขยายเมื่อชี้เมาส์ */
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 520px;
+  margin: 18px 0 8px;
+}
+.thumbs figure {
+  margin: 0;
+}
+.thumbs a {
+  display: block;
+  position: relative;
+}
+.thumbs img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+.thumbs figcaption {
+  margin-top: 8px;
+  color: var(--soft);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+@media (hover: hover) and (min-width: 941px) {
+  .thumbs a:hover,
+  .thumbs a:focus-visible {
+    z-index: 5;
+  }
+  .thumbs img {
+    transform-origin: 0 50%;
+    transition: transform 0.25s ease-out;
+  }
+  .thumbs figure:nth-child(2) img {
+    transform-origin: 88% 50%;
+  }
+  .thumbs a:hover img,
+  .thumbs a:focus-visible img {
+    transform: scale(2.2);
+    border-width: 0;
+    border-radius: 4px;
+    box-shadow: 0 6px 24px rgb(28 19 64 / 0.28);
+  }
+}
+@media (hover: hover) and (min-width: 1180px) {
+  .thumbs figure:nth-child(2) img {
+    transform-origin: 60% 50%;
+  }
+  .thumbs a:hover img,
+  .thumbs a:focus-visible img {
+    transform: scale(2.8);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .thumbs img {
+    transition: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .folds summary::after,
+  .fold > details > summary::after {
+    transition: transform 0.2s;
+  }
 }
 
 /* ท้ายเว็บ */
