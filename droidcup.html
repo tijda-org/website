@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1st DROIDCUP Competition 2027 | สยทน. TIJDA</title>
+<meta name="description" content="การแข่งขันกีฬาหุ่นยนต์ฮิวมานอยด์ขนาดเล็ก (Small Humanoid Robot) สำหรับเยาวชน คัดเลือกตั้งแต่ระดับภูมิภาคจนถึงระดับชาติ จัดขึ้นเป็นครั้งแรกในปี พ.ศ. 2570">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://www.tijda.org/droidcup">
+<link rel="alternate" hreflang="th" href="https://www.tijda.org/droidcup">
+<link rel="alternate" hreflang="en" href="https://www.tijda.org/en/droidcup">
+<link rel="alternate" hreflang="x-default" href="https://www.tijda.org/droidcup">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม">
+<meta property="og:title" content="1st DROIDCUP Competition 2027 | สยทน. TIJDA">
+<meta property="og:description" content="การแข่งขันกีฬาหุ่นยนต์ฮิวมานอยด์ขนาดเล็ก (Small Humanoid Robot) สำหรับเยาวชน คัดเลือกตั้งแต่ระดับภูมิภาคจนถึงระดับชาติ จัดขึ้นเป็นครั้งแรกในปี พ.ศ. 2570">
+<meta property="og:url" content="https://www.tijda.org/droidcup">
+<meta property="og:image" content="https://www.tijda.org/img/og-th.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม">
+<meta property="og:locale" content="th_TH">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="css/fonts/anuphan-thai-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"NGO","@id":"https://www.tijda.org/#organization","name":"สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม","alternateName":["สยทน.","Technology and Innovation Junior Developers Association","TIJDA"],"url":"https://www.tijda.org/","description":"สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม (สยทน.) จัดตั้งขึ้นเพื่อเป็นแหล่งรวมตัวของผู้ที่สนใจ ผู้เชี่ยวชาญ นักการศึกษา และเยาวชนเพื่อยกระดับมาตรฐานความสามารถของเยาวชนด้านเทคโนโลยีและนวัตกรรมให้ก้าวสู่ระดับที่สูงขึ้น","logo":"https://www.tijda.org/img/logo-th-light.gif","image":"https://www.tijda.org/img/og-th.png","email":"tijda.org@gmail.com","telephone":"+66823424267","address":{"@type":"PostalAddress","streetAddress":"65/16 ม.6 ต.สัมปทวน อ.นครชัยศรี จ.นครปฐม","addressCountry":"TH"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"tijda.org@gmail.com","telephone":"+66823424267","availableLanguage":["th","en"]},"member":[{"@type":"Person","name":"ร้อยเอก ดร.ชัชรินทร์ เลิศยศบดินทร์","jobTitle":"นายกสมาคม","image":"https://www.tijda.org/img/committee/%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%AA%E0%B8%A1%E0%B8%B2%E0%B8%84%E0%B8%A1.jpeg"},{"@type":"Person","name":"นายรวิกร กลับประสิทธิ์","jobTitle":"อุปนายก","image":"https://www.tijda.org/img/committee/%E0%B8%AD%E0%B8%B8%E0%B8%9B%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%81.jpeg"},{"@type":"Person","name":"นายภูษณะ ตัวประโคน","jobTitle":"นายทะเบียน","image":"https://www.tijda.org/img/committee/%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%99.jpeg"},{"@type":"Person","name":"นายพัชรพล เลิศวิริยจิตต์","jobTitle":"เหรัญญิก","image":"https://www.tijda.org/img/committee/%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B4%E0%B8%81.jpeg"},{"@type":"Person","name":"นายบุลเสฏฐ์ ปิยะศิรชูโชติ","jobTitle":"เลขานุการ","image":"https://www.tijda.org/img/committee/%E0%B9%80%E0%B8%A5%E0%B8%82%E0%B8%B2%E0%B8%99%E0%B8%B8%E0%B8%81%E0%B8%B2%E0%B8%A3.jpeg"}]},{"@type":"WebSite","@id":"https://www.tijda.org/#website","url":"https://www.tijda.org/","name":"สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม","alternateName":["สยทน.","Technology and Innovation Junior Developers Association","TIJDA"],"inLanguage":["th","en"],"publisher":{"@id":"https://www.tijda.org/#organization"}},{"@type":"WebPage","@id":"https://www.tijda.org/droidcup#webpage","url":"https://www.tijda.org/droidcup","name":"1st DROIDCUP Competition 2027 | สยทน. TIJDA","description":"การแข่งขันกีฬาหุ่นยนต์ฮิวมานอยด์ขนาดเล็ก (Small Humanoid Robot) สำหรับเยาวชน คัดเลือกตั้งแต่ระดับภูมิภาคจนถึงระดับชาติ จัดขึ้นเป็นครั้งแรกในปี พ.ศ. 2570","inLanguage":"th","isPartOf":{"@id":"https://www.tijda.org/#website"},"about":{"@id":"https://www.tijda.org/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม","item":"https://www.tijda.org/"},{"@type":"ListItem","position":2,"name":"1st DROIDCUP Competition 2027","item":"https://www.tijda.org/droidcup"}]}]}</script>
+</head>
+<body data-page="droidcup" data-base="">
+<a class="skip" href="#main">ข้ามไปยังเนื้อหา</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./"><img src="img/logo-th-light.gif" alt="สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม"></a>
+    <nav id="nav" aria-label="เมนู"><ul>
+<li><a href="./">หน้าแรก</a></li>
+<li><a href="about.html">เกี่ยวกับเรา</a></li>
+<li><a href="activities.html">กิจกรรม</a></li>
+<li><a href="membership.html">สมัครสมาชิก</a></li>
+<li><a href="news.html">ประกาศ</a></li>
+<li><a href="contact.html">ติดต่อ</a></li>
+</ul></nav>
+    <div class="lang"><a href="droidcup.html" lang="th" hreflang="th" aria-label="ภาษาไทย" aria-current="true">TH</a><a href="en/droidcup.html" lang="en" hreflang="en" aria-label="English">EN</a></div>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">เมนู</button>
+  </div>
+</header>
+<main id="main">
+  <div class="head inner">
+    <div class="wrap">
+      <div>
+        <h1>1st DROIDCUP Competition 2027</h1>
+        <p class="lead">การแข่งขันกีฬาหุ่นยนต์ฮิวมานอยด์ขนาดเล็ก (Small Humanoid Robot) สำหรับเยาวชน คัดเลือกตั้งแต่ระดับภูมิภาคจนถึงระดับชาติ จัดขึ้นเป็นครั้งแรกในปี พ.ศ. 2570</p>
+      </div>
+      <div class="page-logo"><img src="img/droidcup-logo.gif" alt="DROIDCUP"></div>
+    </div>
+  </div>
+  <section class="sec fold" id="details">
+    <details class="wrap">
+      <summary><h2>รายละเอียดโครงการ</h2><p>กดที่หัวข้อเพื่อแสดงหรือซ่อนรายละเอียด</p></summary>
+      <div class="body folds">
+        <details open>
+          <summary><h3>1. ภาพรวมโครงการ</h3></summary>
+          <div><p>DROIDCUP เป็นกิจกรรมการฝึกอบรมและแข่งขันกีฬาหุ่นยนต์ฮิวมานอยด์ขนาดเล็ก (Small Humanoid Robot) ซึ่งคัดเลือกเยาวชนผู้เข้าแข่งขันอายุไม่เกิน 19 ปี ตั้งแต่ระดับภูมิภาคจนถึงระดับชาติ จัดขึ้นเป็นครั้งแรกในปี พ.ศ. 2570 (ค.ศ. 2027) โดยใช้กีฬาฟุตบอลประเภทเตะจุดโทษ (Football Penalty Kick) เป็นเกมการแข่งขัน</p></div>
+        </details>
+        <details>
+          <summary><h3>2. วัตถุประสงค์โครงการ</h3></summary>
+          <div><ul>
+<li>ส่งเสริมการเรียนรู้และการพัฒนาทักษะด้านหุ่นยนต์ฮิวมานอยด์ขนาดเล็ก</li>
+<li>สร้างเวทีการแข่งขันกีฬาหุ่นยนต์ฮิวมานอยด์ที่เปิดโอกาสให้เยาวชนเข้าร่วมตั้งแต่ระดับภูมิภาค ระดับประเทศ จนถึงระดับนานาชาติ</li>
+<li>สร้างเครือข่ายความร่วมมือระหว่างเยาวชน สถาบันการศึกษา และผู้พัฒนาหุ่นยนต์ ทั้งในประเทศไทยและต่างประเทศ</li>
+</ul></div>
+        </details>
+        <details>
+          <summary><h3>3. คุณสมบัติผู้เข้าร่วมกิจกรรม</h3></summary>
+          <div><ul>
+<li>เป็นเยาวชนอายุไม่เกิน 19 ปี โดยใช้เกณฑ์เดียวกันทุกทีมและไม่มีการแบ่งรุ่นอายุ</li>
+<li>ไม่จำกัดสังกัด</li>
+</ul></div>
+        </details>
+        <details>
+          <summary><h3>4. การจัดทีม</h3></summary>
+          <div><p>แต่ละทีมประกอบด้วย</p>
+<ul>
+<li>ผู้เข้าแข่งขัน 3 คน ซึ่งมีอายุไม่เกิน 19 ปี</li>
+<li>ผู้ควบคุมทีม 1 คน ซึ่งเป็นครูหรือผู้ปกครอง</li>
+</ul>
+<p>สมาชิกในทีมสามารถคละสังกัดได้ ทั้งผู้เข้าแข่งขันและผู้ควบคุมทีม</p></div>
+        </details>
+        <details>
+          <summary><h3>5. กิจกรรมฝึกอบรมและการแข่งขัน</h3></summary>
+          <div><h4>การอบรมและการแข่งขันระดับภูมิภาค</h4>
+<p>จัดในรูปแบบออนไลน์ (Online) รวม 2 วัน แบ่งเป็นการฝึกอบรม 1 วัน และการแข่งขัน 1 วัน ทั้ง 4 ภูมิภาคแข่งขันพร้อมกันในรูปแบบ Virtual Competition ได้แก่</p>
+<ul>
+<li>ภาคเหนือ</li>
+<li>ภาคตะวันออกเฉียงเหนือ</li>
+<li>ภาคกลางและภาคตะวันออก</li>
+<li>ภาคใต้</li>
+</ul>
+<h4>การแข่งขันรอบชิงชนะเลิศระดับชาติ</h4>
+<p>จัด ณ สถานที่แข่งขัน (On-Site) รวม 2 วัน แบ่งเป็นวันเตรียมความพร้อม 1 วัน และวันเก็บคะแนนเพื่อตัดสินผล 1 วัน ในรูปแบบ Physical Competition</p></div>
+        </details>
+        <details>
+          <summary><h3>6. ประเภทการแข่งขัน</h3></summary>
+          <div><div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>ประเภท</th>
+<th>ใช้ในรอบ</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Virtual Competition</td>
+<td>รอบคัดเลือกระดับภูมิภาค</td>
+</tr>
+<tr>
+<td>Physical Competition</td>
+<td>รอบชิงชนะเลิศระดับชาติ</td>
+</tr>
+</tbody></table></div></div>
+        </details>
+        <details>
+          <summary><h3>7. รางวัลระดับเหรียญ</h3></summary>
+          <div><p>รางวัลระดับเหรียญมอบให้ตามระดับคะแนนที่แต่ละทีมทำได้ ทั้งในรอบคัดเลือกระดับภูมิภาคและรอบชิงชนะเลิศระดับชาติ</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>รางวัล</th>
+<th>คะแนนที่ทำได้</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>เหรียญทอง</td>
+<td>80–100%</td>
+</tr>
+<tr>
+<td>เหรียญเงิน</td>
+<td>70–79%</td>
+</tr>
+<tr>
+<td>เหรียญทองแดง</td>
+<td>60–69%</td>
+</tr>
+<tr>
+<td>เกียรติบัตรเข้าร่วมกิจกรรม</td>
+<td>ต่ำกว่า 60%</td>
+</tr>
+</tbody></table></div></div>
+        </details>
+        <details>
+          <summary><h3>8. รางวัลการจัดอันดับ</h3></summary>
+          <div><h4>รอบคัดเลือกระดับภูมิภาค</h4>
+<p>ทีมที่ได้รับการจัดอันดับจะได้รับรางวัลและสิทธิ์ดังนี้</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>อันดับ</th>
+<th>รางวัลและสิทธิ์</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>อันดับ 1 ของแต่ละภูมิภาค</td>
+<td>ชุดหุ่นยนต์ฮิวมานอยด์ รุ่น droidcup-one มูลค่า 25,000 บาท (รวม 4 รางวัล)</td>
+</tr>
+<tr>
+<td>อันดับ 1–3</td>
+<td>ยกเว้นค่าสมัครรอบชิงชนะเลิศระดับชาติ</td>
+</tr>
+<tr>
+<td>อันดับ 1–10</td>
+<td>คูปองส่วนลด 50% (มูลค่า 12,500 บาท)</td>
+</tr>
+<tr>
+<td>อันดับ 11–20</td>
+<td>คูปองส่วนลด 40% (มูลค่า 10,000 บาท)</td>
+</tr>
+<tr>
+<td>อันดับ 21 เป็นต้นไป</td>
+<td>คูปองส่วนลด 30% (มูลค่า 7,500 บาท)</td>
+</tr>
+</tbody></table></div>
+<p>คูปองส่วนลดใช้สำหรับซื้อชุดหุ่นยนต์ฮิวมานอยด์ รุ่น droidcup-one</p>
+<h4>รอบชิงชนะเลิศระดับชาติ</h4>
+<p>ทีมที่ได้อันดับ 1–3 จะได้รับรางวัลดังนี้</p>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>อันดับ</th>
+<th>รางวัล</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>อันดับ 1</td>
+<td>โล่รางวัลและทุนการศึกษา 10,000 บาท</td>
+</tr>
+<tr>
+<td>อันดับ 2</td>
+<td>โล่รางวัลและทุนการศึกษา 5,000 บาท</td>
+</tr>
+<tr>
+<td>อันดับ 3</td>
+<td>โล่รางวัลและทุนการศึกษา 3,000 บาท</td>
+</tr>
+</tbody></table></div></div>
+        </details>
+        <details>
+          <summary><h3>9. ค่าสมัคร</h3></summary>
+          <div><div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>รอบการแข่งขัน</th>
+<th>ค่าสมัครอบรมและแข่งขัน</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>รอบคัดเลือกระดับภูมิภาค</td>
+<td>ทีมละ 800 บาท</td>
+</tr>
+<tr>
+<td>รอบชิงชนะเลิศระดับชาติ</td>
+<td>ทีมละ 1,200 บาท</td>
+</tr>
+</tbody></table></div></div>
+        </details>
+        <details>
+          <summary><h3>10. การฝึกอบรมและการแข่งขันแบบ Virtual</h3></summary>
+          <div><p>การฝึกอบรมและการแข่งขันในรอบคัดเลือกระดับภูมิภาคจัดทางออนไลน์ทั้งหมด โดยใช้ห้อง Zoom Meeting เป็นทั้งห้องเรียนและเวทีแข่งขัน ผู้เข้าแข่งขันจะทำงานกับหุ่นยนต์ฮิวมานอยด์จำลองผ่านเว็บเบราว์เซอร์ (Google Chrome) จึงไม่จำเป็นต้องมีหุ่นยนต์จริงในรอบนี้</p>
+<h4>ซอฟต์แวร์ที่ใช้</h4>
+<ul>
+<li><strong>DROIDCUP IDE</strong> ใช้สร้างและแก้ไขโปรแกรมการเคลื่อนไหวของหุ่นยนต์ โดยกำหนดมุมของข้อต่อทีละขั้น นำท่าทางมาเรียงต่อกันเป็นโปรแกรม และดูผลกับหุ่นยนต์จำลอง 3 มิติได้ทันที</li>
+<li><strong>DROIDCUP Arena</strong> เป็นสนามแข่งขันจำลอง เพื่อให้ผู้ใช้นำโปรแกรมที่สร้างไว้มาสั่งให้หุ่นยนต์ทำงานบนสภาพแวดล้อมเสมือนจริงตามหลักฟิสิกส์</li>
+</ul>
+<div class="thumbs"><figure><a href="img/online-learning/droidcup-ide.png" target="_blank" rel="noopener"><img src="img/online-learning/droidcup-ide.png" loading="lazy" decoding="async" alt="DROIDCUP IDE สร้างโปรแกรมการเคลื่อนไหว"></a><figcaption>DROIDCUP IDE สร้างโปรแกรมการเคลื่อนไหว</figcaption></figure><figure><a href="img/online-learning/droidcup-arena.png" target="_blank" rel="noopener"><img src="img/online-learning/droidcup-arena.png" loading="lazy" decoding="async" alt="DROIDCUP Arena สนามแข่งขันจำลอง"></a><figcaption>DROIDCUP Arena สนามแข่งขันจำลอง</figcaption></figure></div>
+<h4>ลำดับกิจกรรม</h4>
+<ol>
+<li><strong>วันฝึกอบรม</strong> ผู้เข้าแข่งขันเข้าห้อง Zoom Meeting เพื่อเรียนรู้การใช้ DROIDCUP IDE และ DROIDCUP Arena พร้อมฝึกสร้างโปรแกรมให้หุ่นยนต์จำลอง</li>
+<li><strong>วันแข่งขัน</strong> ผู้เข้าแข่งขันเข้าห้อง Zoom Meeting ซึ่งใช้เป็นเวทีแข่งขัน แล้วนำโปรแกรมของทีมไปแข่งขันใน DROIDCUP Arena</li>
+</ol>
+<h4>สิ่งที่แต่ละทีมต้องเตรียม</h4>
+<ul>
+<li>คอมพิวเตอร์ที่ติดตั้งเว็บเบราว์เซอร์ Google Chrome</li>
+<li>โปรแกรม Zoom สำหรับเข้าห้องเรียนและเวทีแข่งขัน</li>
+<li>การเชื่อมต่ออินเทอร์เน็ต</li>
+</ul></div>
+        </details>
+        <details>
+          <summary><h3>11. ข้อกำหนดของหุ่นยนต์ในรอบชิงชนะเลิศระดับชาติ</h3></summary>
+          <div><ul>
+<li>หุ่นยนต์ต้องเป็นฮิวมานอยด์สองขา (Bipedal Humanoid) ที่เดินคล้ายมนุษย์โดยปราศจากการค้ำยัน ซึ่งอาจใช้การสลับยกเท้า เอียงเท้า และถ่ายเทจุดศูนย์ถ่วง ในการสร้างท่าทางการเคลื่อนไหว</li>
+<li>หุ่นยนต์ต้องมีศีรษะ (Head) ลำตัว (Torso) แขน 2 ข้าง (Arms) และขา 2 ข้าง (Legs)</li>
+<li>ความสูงของหุ่นยนต์ในท่ายืนต้องมากกว่า 30 เซนติเมตร แต่ไม่เกิน 80 เซนติเมตร</li>
+<li>ฝ่าเท้า (Foot) ต้องมีความยาวไม่เกิน 20 เซนติเมตร และไม่เกินร้อยละ 50 ของความยาวขาเมื่อเหยียดตรง</li>
+<li>แต่ละทีมใช้หุ่นยนต์ได้ 1 ตัว ห้ามเปลี่ยนตัวหุ่นยนต์ระหว่างการแข่งขัน และห้ามใช้หุ่นยนต์ร่วมกับทีมอื่น</li>
+<li>ห้ามใช้อุปกรณ์รบกวนสัญญาณหรือเซนเซอร์ของผู้อื่น และห้ามใช้อุปกรณ์ที่อาจก่อให้เกิดความเสียหายหรืออันตรายต่อสนาม ผู้เข้าแข่งขัน หรือผู้ชม</li>
+<li>หุ่นยนต์ต้องผ่านการตรวจสอบทางเทคนิค (Technical Inspection) ก่อนการแข่งขัน</li>
+<li>การดำเนินการใดที่ทำให้เกิดข้อสงสัยว่าเป็นไปตามข้อกำหนดหรือไม่ ให้ถือว่าทีมนั้นจงใจฝ่าฝืนข้อกำหนด และให้ถือคำตัดสินของกรรมการเป็นที่สิ้นสุด</li>
+</ul></div>
+        </details>
+        <details>
+          <summary><h3>12. เกมการแข่งขัน</h3></summary>
+          <div><ul>
+<li>สนามแข่งขันปูด้วยพรมสีเขียวคล้ายสนามหญ้าเทียม และตีเส้นเป็นสนามฟุตบอลจำลอง</li>
+<li>หุ่นยนต์ต้องใช้ขาเท่านั้นในการเตะลูกบอลจำลองจำนวน 3 ลูก ให้เข้าประตูอย่างสมบูรณ์โดยใช้เวลาน้อยที่สุด</li>
+<li>ขนาดของสนามและประตู การนับแต้ม และการนับฟาวล์ จะประกาศในวันจัดกิจกรรม</li>
+</ul></div>
+        </details>
+        <details>
+          <summary><h3>13. กำหนดการ</h3></summary>
+          <div><h4>การอบรมและการแข่งขันระดับภูมิภาค (Online)</h4>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>ภูมิภาค</th>
+<th>วันรับสมัคร</th>
+<th>วันจัดกิจกรรม</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ภาคเหนือ</td>
+<td>รอประกาศ</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>ภาคตะวันออกเฉียงเหนือ</td>
+<td>รอประกาศ</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>ภาคกลางและภาคตะวันออก</td>
+<td>รอประกาศ</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>ภาคใต้</td>
+<td>รอประกาศ</td>
+<td>รอประกาศ</td>
+</tr>
+</tbody></table></div>
+<h4>การแข่งขันรอบชิงชนะเลิศระดับชาติ (On-Site)</h4>
+<div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>วันที่</th>
+<th>สถานที่</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>รอประกาศ</td>
+<td>รอประกาศ</td>
+</tr>
+</tbody></table></div></div>
+        </details>
+        <details>
+          <summary><h3>14. การสมัครร่วมกิจกรรม</h3></summary>
+          <div><ul>
+<li>รอบคัดเลือกเปิดรับสมัครเยาวชนทั่วประเทศ ดูรายละเอียดที่<a href="#regional">ประกาศรอบคัดเลือกระดับภูมิภาค</a></li>
+<li>รอบชิงชนะเลิศเปิดรับสมัครเยาวชนทั่วประเทศ ไม่จำเป็นต้องผ่านรอบคัดเลือก ดูรายละเอียดที่<a href="#national">ประกาศรอบชิงชนะเลิศระดับชาติ</a></li>
+</ul></div>
+        </details>
+      </div>
+    </details>
+  </section>
+  <section class="sec fold" id="regional">
+    <details class="wrap">
+      <summary><h2>ประกาศรอบคัดเลือกระดับภูมิภาค</h2><p>การสมัคร การตรวจสอบรายชื่อ และการเตรียมตัวสำหรับรอบ Virtual Competition</p></summary>
+      <div class="body folds">
+        <details open>
+          <summary><h3>1. การสมัครรอบคัดเลือกระดับภูมิภาค</h3></summary>
+          <div><div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>รายการ</th>
+<th>รายละเอียด</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ผู้มีสิทธิ์สมัคร</td>
+<td>เยาวชนทั่วประเทศอายุไม่เกิน 19 ปี</td>
+</tr>
+<tr>
+<td>ช่วงเวลารับสมัคร</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>ช่องทางการสมัคร</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>วิธีชำระค่าสมัคร</td>
+<td>รอประกาศ</td>
+</tr>
+</tbody></table></div></div>
+        </details>
+        <details>
+          <summary><h3>2. การตรวจสอบรายชื่อรอบคัดเลือกระดับภูมิภาค</h3></summary>
+          <div><div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>รายการ</th>
+<th>รายละเอียด</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>วันประกาศรายชื่อ</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>ช่องทางตรวจสอบรายชื่อ</td>
+<td>รอประกาศ</td>
+</tr>
+</tbody></table></div></div>
+        </details>
+        <details>
+          <summary><h3>3. การเตรียมตัวเข้าร่วมกิจกรรมรอบคัดเลือกระดับภูมิภาค</h3></summary>
+          <div><div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>รายการ</th>
+<th>รายละเอียด</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>วันและเวลาฝึกอบรม</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>วันและเวลาแข่งขัน</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>ลิงก์เข้าห้อง Zoom Meeting</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>ลิงก์และบัญชีเข้าใช้ซอฟต์แวร์</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>เอกสารที่ต้องใช้</td>
+<td>รอประกาศ</td>
+</tr>
+</tbody></table></div></div>
+        </details>
+      </div>
+    </details>
+  </section>
+  <section class="sec fold" id="national">
+    <details class="wrap">
+      <summary><h2>ประกาศรอบชิงชนะเลิศระดับชาติ</h2><p>การสมัคร การตรวจสอบรายชื่อ และการเตรียมตัวสำหรับรอบ Physical Competition</p></summary>
+      <div class="body folds">
+        <details open>
+          <summary><h3>1. การสมัครรอบชิงชนะเลิศระดับชาติ</h3></summary>
+          <div><div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>รายการ</th>
+<th>รายละเอียด</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ผู้มีสิทธิ์สมัคร</td>
+<td>เยาวชนทั่วประเทศอายุไม่เกิน 19 ปี ไม่จำเป็นต้องผ่านรอบคัดเลือก</td>
+</tr>
+<tr>
+<td>ช่วงเวลารับสมัคร</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>ช่องทางการสมัคร</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>วิธีชำระค่าสมัคร</td>
+<td>รอประกาศ</td>
+</tr>
+</tbody></table></div></div>
+        </details>
+        <details>
+          <summary><h3>2. การตรวจสอบรายชื่อรอบชิงชนะเลิศระดับชาติ</h3></summary>
+          <div><div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>รายการ</th>
+<th>รายละเอียด</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>วันประกาศรายชื่อ</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>ช่องทางตรวจสอบรายชื่อ</td>
+<td>รอประกาศ</td>
+</tr>
+</tbody></table></div></div>
+        </details>
+        <details>
+          <summary><h3>3. การเตรียมตัวเข้าร่วมกิจกรรมรอบชิงชนะเลิศระดับชาติ</h3></summary>
+          <div><div class="scroll" tabindex="0"><table>
+<thead>
+<tr>
+<th>รายการ</th>
+<th>รายละเอียด</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>วันเตรียมความพร้อม</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>วันเก็บคะแนนเพื่อตัดสินผล</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>เวลาลงทะเบียนและกำหนดการแต่ละวัน</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>เวลาตรวจสอบทางเทคนิค (Technical Inspection)</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>สถานที่จัดกิจกรรม</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>แผนที่และการเดินทาง</td>
+<td>รอประกาศ</td>
+</tr>
+<tr>
+<td>อุปกรณ์และเอกสารที่ต้องใช้</td>
+<td>รอประกาศ</td>
+</tr>
+</tbody></table></div></div>
+        </details>
+      </div>
+    </details>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="logo"><img src="img/logo-th-dark.gif" alt="" loading="lazy"></div>
+    <div><p><strong>สมาคมส่งเสริมเยาวชนนักพัฒนาเทคโนโลยีและนวัตกรรม</strong></p>
+<p>Technology and Innovation Junior Developers Association (TIJDA)</p></div>
+    <ul>
+<li><a href="./">หน้าแรก</a></li>
+<li><a href="about.html">เกี่ยวกับเรา</a></li>
+<li><a href="activities.html">กิจกรรม</a></li>
+<li><a href="membership.html">สมัครสมาชิก</a></li>
+<li><a href="news.html">ประกาศ</a></li>
+<li><a href="contact.html">ติดต่อ</a></li>
+</ul>
+  </div>
+</footer>
+<script src="js/shapes.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

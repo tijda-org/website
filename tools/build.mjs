@@ -17,7 +17,10 @@ const PAGE_TYPE = { about: "AboutPage", contact: "ContactPage", activities: "Col
 const OG_LOCALE = { th: "th_TH", en: "en_US" };
 
 const reader = (lang) => (path) => readFile(join(ROOT, "content", lang, path), "utf8");
-const address = (page, lang) => `${SITE}/${lang === "th" ? "" : `${lang}/`}${fileOf(page)}`;
+/* หน้าที่ประกาศที่อยู่แบบสั้น เช่น www.tijda.org/droidcup (GitHub Pages เปิด droidcup.html ให้เอง) */
+const SHORT_URL = new Set(["droidcup"]);
+const address = (page, lang) =>
+  `${SITE}/${lang === "th" ? "" : `${lang}/`}${SHORT_URL.has(page) ? page : fileOf(page)}`;
 const absolute = (path) => `${SITE}/${encodeURI(path)}`;
 
 async function write(path, text) {
@@ -96,6 +99,25 @@ function structuredData({ page, lang, view, org }) {
       about: { "@id": orgId },
     },
   ];
+  if (view.meta.event_start) {
+    graph.push({
+      "@type": "SportsEvent",
+      name: view.meta.title,
+      description: view.description,
+      url,
+      startDate: view.meta.event_start,
+      endDate: view.meta.event_end,
+      eventStatus: "https://schema.org/EventScheduled",
+      eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+      location: {
+        "@type": "Place",
+        name: view.meta.event_place,
+        address: { "@type": "PostalAddress", addressCountry: "TH" },
+      },
+      image: absolute("img/logo-droidcup.jpg"),
+      organizer: { "@id": orgId },
+    });
+  }
   if (page !== "home") {
     graph.push({
       "@type": "BreadcrumbList",

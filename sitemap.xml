@@ -37,6 +37,12 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tijda.org/contact.html"/>
 </url>
 <url>
+<loc>https://www.tijda.org/droidcup</loc>
+<xhtml:link rel="alternate" hreflang="th" href="https://www.tijda.org/droidcup"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.tijda.org/en/droidcup"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.tijda.org/droidcup"/>
+</url>
+<url>
 <loc>https://www.tijda.org/en/</loc>
 <xhtml:link rel="alternate" hreflang="th" href="https://www.tijda.org/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.tijda.org/en/"/>
@@ -71,5 +77,11 @@
 <xhtml:link rel="alternate" hreflang="th" href="https://www.tijda.org/contact.html"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.tijda.org/en/contact.html"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://www.tijda.org/contact.html"/>
+</url>
+<url>
+<loc>https://www.tijda.org/en/droidcup</loc>
+<xhtml:link rel="alternate" hreflang="th" href="https://www.tijda.org/droidcup"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.tijda.org/en/droidcup"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://www.tijda.org/droidcup"/>
 </url>
 </urlset>

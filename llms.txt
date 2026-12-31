@@ -18,6 +18,7 @@
 - [สมัครสมาชิก](https://www.tijda.org/membership.html): สมาคมเปิดรับสมัครสมาชิกสำหรับผู้สนใจร่วมภารกิจเพื่อพัฒนาเยาวชนด้านเทคโนโลยีและนวัตกรรมไปด้วยกัน
 - [ประกาศ](https://www.tijda.org/news.html): รายชื่อผู้สมัครสมาชิกที่อยู่ระหว่างประกาศ และข่าวจากสมาคม
 - [ติดต่อสมาคม](https://www.tijda.org/contact.html): สอบถามเรื่องการสมัครสมาชิก กิจกรรมสำหรับเยาวชน หรือความร่วมมือกับสมาคม
+- [1st DROIDCUP Competition 2027](https://www.tijda.org/droidcup): การแข่งขันกีฬาหุ่นยนต์ฮิวมานอยด์ขนาดเล็ก (Small Humanoid Robot) สำหรับเยาวชน คัดเลือกตั้งแต่ระดับภูมิภาคจนถึงระดับชาติ จัดขึ้นเป็นครั้งแรกในปี พ.ศ. 2570
 
 ## English pages
 
@@ -27,6 +28,7 @@
 - [Membership](https://www.tijda.org/en/membership.html): Membership is open to anyone who wants to join our mission of developing young people in technology and innovation together.
 - [Notices](https://www.tijda.org/en/news.html): Membership applicants currently under notice, and news from the association.
 - [Contact us](https://www.tijda.org/en/contact.html): Ask about membership, youth activities or working with the association.
+- [1st DROIDCUP Competition 2027](https://www.tijda.org/en/droidcup): A small humanoid robot sports competition for young people, with selection from regional to national level, held for the first time in 2027.
 
 ## Optional
 

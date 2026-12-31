@@ -66,6 +66,7 @@
 
   function setupFigure() {
     const holder = document.querySelector("[data-shapes]");
+    if (!holder) return;
     const lines = [...holder.querySelectorAll("line")];
     const names = holder.dataset.shapes.split(" ").filter((name) => SHAPES[name]);
     if (!names.length || reducedMotion.matches) return;
@@ -116,6 +117,15 @@
     document.querySelector(".foot").innerHTML = view.footer;
   }
 
+  /* ลิงก์ที่ชี้มายังส่วนที่ซ่อนอยู่ เช่น droidcup#regional จะเปิดส่วนนั้นให้ */
+  function openLinkedSection() {
+    const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const fold = target && target.querySelector(":scope > details");
+    if (!fold) return;
+    fold.open = true;
+    target.scrollIntoView();
+  }
+
   async function start() {
     if (isLocal) {
       try {
@@ -126,6 +136,12 @@
     }
     setupMenu();
     setupFigure();
+    openLinkedSection();
+    addEventListener("hashchange", openLinkedSection);
+    /* กดลิงก์เดิมซ้ำหลังซ่อนส่วนนั้นไปแล้ว ที่อยู่ไม่เปลี่ยนจึงต้องเปิดเอง */
+    document.addEventListener("click", (event) => {
+      if (event.target.closest('a[href^="#"]')) setTimeout(openLinkedSection);
+    });
   }
 
   start();

@@ -9,7 +9,7 @@
     root.TijdaRender = factory(root.marked, SHAPES);
   }
 })(globalThis, (marked, SHAPES) => {
-  const PAGES = ["home", "about", "activities", "membership", "news", "contact"];
+  const PAGES = ["home", "about", "activities", "membership", "news", "contact", "droidcup"];
   const LANGS = ["th", "en"];
   const EMBED = /^!\[\[(.+?)\]\]\s*$/;
   const GRADIENT = [
@@ -116,11 +116,32 @@
     const site = parse(await read("site.md"));
     const sample = (meta) => (meta.sample === "true" ? `<p class="sample">${esc(site.meta.sample_label)}</p>` : "");
 
+    /* ย่อหน้าที่มีแต่รูป: แสดงเป็นรูปย่อพร้อมคำบรรยายจาก [คำอธิบาย] ขยายเมื่อชี้เมาส์ และกดเพื่อเปิดรูปเต็ม */
+    const thumbnails = (html) =>
+      html.replace(/<p>((?:<img [^>]+>\s*)+)<\/p>/g, (_, images) => {
+        const cards = images.match(/<img [^>]+>/g).map((image) => {
+          const [, src] = image.match(/src="([^"]+)"/);
+          const [, alt] = image.match(/alt="([^"]*)"/);
+          return `<figure><a href="${src}" target="_blank" rel="noopener">${image}</a><figcaption>${alt}</figcaption></figure>`;
+        });
+        return `<div class="thumbs">${cards.join("")}</div>`;
+      });
+
     const layouts = {
       text: async (body) => `<div class="body">${await flow(body)}</div>`,
       list: (body) => items(body, "rows"),
       columns: (body) => items(body, "cols"),
       steps: (body) => items(body, "steps"),
+      accordion: (body) => `<div class="body folds">${splitItems(body)
+        .map(
+          (item, i) => `
+        <details${i === 0 ? " open" : ""}>
+          <summary><h3>${esc(item.title)}</h3></summary>
+          <div>${thumbnails(markdown(item.body))}</div>
+        </details>`,
+        )
+        .join("")}
+      </div>`,
       people: (body) => `<div class="body people">${parsePeople(body)
         .map(
           ({ name, image, role }) => `
@@ -182,6 +203,16 @@
       const classes = ["sec", meta.background === "tint" && "tint", layout === "columns" && "wide"]
         .filter(Boolean)
         .join(" ");
+      /* collapse: open หรือ closed ทำให้ซ่อนและแสดงได้ทั้งส่วน */
+      if (meta.collapse) {
+        return `
+  <section class="${classes} fold" id="${id}">
+    <details class="wrap"${meta.collapse === "open" ? " open" : ""}>
+      <summary><h2>${esc(meta.title)}</h2>${meta.lead ? `<p>${esc(meta.lead)}</p>` : ""}${sample(meta)}</summary>
+      ${await layouts[layout](body)}
+    </details>
+  </section>`;
+      }
       return `
   <section class="${classes}" id="${id}">
     <div class="wrap">
@@ -222,6 +253,11 @@
     const langLink = (to, label, name) =>
       `<a href="${pageUrl(page, to)}" lang="${to}" hreflang="${to}" aria-label="${name}"${to === lang ? ' aria-current="true"' : ""}>${label}</a>`;
 
+    /* หน้าที่ระบุ logo: แสดงโลโก้แทนรูปแถบสี */
+    const emblem = meta.logo
+      ? `<div class="page-logo"><img src="${asset(meta.logo)}" alt="${esc(meta.logo_alt || meta.title)}"></div>`
+      : `<div data-shapes="${shapesOf(meta).join(" ")}">${figure(shapesOf(meta)[0])}</div>`;
+
     return {
       meta,
       site: site.meta,
@@ -244,7 +280,7 @@
         <p class="lead">${esc(meta.lead)}</p>
         ${intro}
       </div>
-      <div data-shapes="${shapesOf(meta).join(" ")}">${figure(shapesOf(meta)[0])}</div>
+      ${emblem}
     </div>
   </div>${sections}
 `,

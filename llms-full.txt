@@ -144,9 +144,13 @@ URL: https://www.tijda.org/about.html
 
 กิจกรรมการแข่งขันหุ่นยนต์ฮิวมานอยด์ระดับเยาวชน
 
+[ดูรายละเอียด](https://www.tijda.org/droidcup)
+
 #### Innovedex
 
 กิจกรรมการแข่งขันหุ่นยนต์และปัญญาประดิษฐ์ระดับเยาวชน
+
+[ดูรายละเอียด](https://innovedex.com/)
 
 ### อยากจัดกิจกรรมร่วมกัน
 
@@ -182,9 +186,9 @@ URL: https://www.tijda.org/activities.html
 
 | ประเภท | ค่าลงทะเบียน | ค่าบำรุง |
 |---|---|---|
-| สามัญ แบบรายปี | 500 บาท ครั้งแรกครั้งเดียว | 300 บาทต่อปี |
+| สามัญ แบบรายปี | 500 บาท | 300 บาทต่อปี |
 | สามัญ แบบตลอดชีพ | 2,000 บาท | ไม่มี |
-| วิสามัญ | 100 บาท ครั้งแรกครั้งเดียว | 100 บาทต่อปี |
+| วิสามัญ | 100 บาท | ไม่มี |
 | กิตติมศักดิ์ | ไม่มี | ไม่มี |
 
 ### ขั้นตอนการสมัคร
@@ -223,6 +227,10 @@ URL: https://www.tijda.org/membership.html
 
 ขณะนี้ยังไม่มีประกาศ
 
+### ข้อบังคับสมาคม
+
+เอกสารข้อบังคับสมาคมอยู่ระหว่างการเตรียมเผยแพร่
+
 URL: https://www.tijda.org/news.html
 
 ---
@@ -241,6 +249,10 @@ URL: https://www.tijda.org/news.html
 
 [082-342-4267](tel:+66823424267)
 
+#### Facebook
+
+[เพจทางการของสมาคม](https://www.facebook.com/tijda2027)
+
 #### LINE OpenChat
 
 [เข้าร่วม OpenChat “TIJDA”](https://line.me/ti/g2/_3nA9PPIqDbrV9ak0yckzLw__GXYtyqULLLoyw?utm_source=invitation&utm_medium=link_copy&utm_campaign=default)
@@ -250,6 +262,229 @@ URL: https://www.tijda.org/news.html
 65/16 ม.6 ต.สัมปทวน อ.นครชัยศรี จ.นครปฐม
 
 URL: https://www.tijda.org/contact.html
+
+---
+
+## 1st DROIDCUP Competition 2027
+
+การแข่งขันกีฬาหุ่นยนต์ฮิวมานอยด์ขนาดเล็ก (Small Humanoid Robot) สำหรับเยาวชน คัดเลือกตั้งแต่ระดับภูมิภาคจนถึงระดับชาติ จัดขึ้นเป็นครั้งแรกในปี พ.ศ. 2570
+
+### รายละเอียดโครงการ
+
+กดที่หัวข้อเพื่อแสดงหรือซ่อนรายละเอียด
+
+#### 1. ภาพรวมโครงการ
+
+DROIDCUP เป็นกิจกรรมการฝึกอบรมและแข่งขันกีฬาหุ่นยนต์ฮิวมานอยด์ขนาดเล็ก (Small Humanoid Robot) ซึ่งคัดเลือกเยาวชนผู้เข้าแข่งขันอายุไม่เกิน 19 ปี ตั้งแต่ระดับภูมิภาคจนถึงระดับชาติ จัดขึ้นเป็นครั้งแรกในปี พ.ศ. 2570 (ค.ศ. 2027) โดยใช้กีฬาฟุตบอลประเภทเตะจุดโทษ (Football Penalty Kick) เป็นเกมการแข่งขัน
+
+#### 2. วัตถุประสงค์โครงการ
+
+- ส่งเสริมการเรียนรู้และการพัฒนาทักษะด้านหุ่นยนต์ฮิวมานอยด์ขนาดเล็ก
+- สร้างเวทีการแข่งขันกีฬาหุ่นยนต์ฮิวมานอยด์ที่เปิดโอกาสให้เยาวชนเข้าร่วมตั้งแต่ระดับภูมิภาค ระดับประเทศ จนถึงระดับนานาชาติ
+- สร้างเครือข่ายความร่วมมือระหว่างเยาวชน สถาบันการศึกษา และผู้พัฒนาหุ่นยนต์ ทั้งในประเทศไทยและต่างประเทศ
+
+#### 3. คุณสมบัติผู้เข้าร่วมกิจกรรม
+
+- เป็นเยาวชนอายุไม่เกิน 19 ปี โดยใช้เกณฑ์เดียวกันทุกทีมและไม่มีการแบ่งรุ่นอายุ
+- ไม่จำกัดสังกัด
+
+#### 4. การจัดทีม
+
+แต่ละทีมประกอบด้วย
+
+- ผู้เข้าแข่งขัน 3 คน ซึ่งมีอายุไม่เกิน 19 ปี
+- ผู้ควบคุมทีม 1 คน ซึ่งเป็นครูหรือผู้ปกครอง
+
+สมาชิกในทีมสามารถคละสังกัดได้ ทั้งผู้เข้าแข่งขันและผู้ควบคุมทีม
+
+#### 5. กิจกรรมฝึกอบรมและการแข่งขัน
+
+#### การอบรมและการแข่งขันระดับภูมิภาค
+
+จัดในรูปแบบออนไลน์ (Online) รวม 2 วัน แบ่งเป็นการฝึกอบรม 1 วัน และการแข่งขัน 1 วัน ทั้ง 4 ภูมิภาคแข่งขันพร้อมกันในรูปแบบ Virtual Competition ได้แก่
+
+- ภาคเหนือ
+- ภาคตะวันออกเฉียงเหนือ
+- ภาคกลางและภาคตะวันออก
+- ภาคใต้
+
+#### การแข่งขันรอบชิงชนะเลิศระดับชาติ
+
+จัด ณ สถานที่แข่งขัน (On-Site) รวม 2 วัน แบ่งเป็นวันเตรียมความพร้อม 1 วัน และวันเก็บคะแนนเพื่อตัดสินผล 1 วัน ในรูปแบบ Physical Competition
+
+#### 6. ประเภทการแข่งขัน
+
+| ประเภท | ใช้ในรอบ |
+|---|---|
+| Virtual Competition | รอบคัดเลือกระดับภูมิภาค |
+| Physical Competition | รอบชิงชนะเลิศระดับชาติ |
+
+#### 7. รางวัลระดับเหรียญ
+
+รางวัลระดับเหรียญมอบให้ตามระดับคะแนนที่แต่ละทีมทำได้ ทั้งในรอบคัดเลือกระดับภูมิภาคและรอบชิงชนะเลิศระดับชาติ
+
+| รางวัล | คะแนนที่ทำได้ |
+|---|---|
+| เหรียญทอง | 80–100% |
+| เหรียญเงิน | 70–79% |
+| เหรียญทองแดง | 60–69% |
+| เกียรติบัตรเข้าร่วมกิจกรรม | ต่ำกว่า 60% |
+
+#### 8. รางวัลการจัดอันดับ
+
+#### รอบคัดเลือกระดับภูมิภาค
+
+ทีมที่ได้รับการจัดอันดับจะได้รับรางวัลและสิทธิ์ดังนี้
+
+| อันดับ | รางวัลและสิทธิ์ |
+|---|---|
+| อันดับ 1 ของแต่ละภูมิภาค | ชุดหุ่นยนต์ฮิวมานอยด์ รุ่น droidcup-one มูลค่า 25,000 บาท (รวม 4 รางวัล) |
+| อันดับ 1–3 | ยกเว้นค่าสมัครรอบชิงชนะเลิศระดับชาติ |
+| อันดับ 1–10 | คูปองส่วนลด 50% (มูลค่า 12,500 บาท) |
+| อันดับ 11–20 | คูปองส่วนลด 40% (มูลค่า 10,000 บาท) |
+| อันดับ 21 เป็นต้นไป | คูปองส่วนลด 30% (มูลค่า 7,500 บาท) |
+
+คูปองส่วนลดใช้สำหรับซื้อชุดหุ่นยนต์ฮิวมานอยด์ รุ่น droidcup-one
+
+#### รอบชิงชนะเลิศระดับชาติ
+
+ทีมที่ได้อันดับ 1–3 จะได้รับรางวัลดังนี้
+
+| อันดับ | รางวัล |
+|---|---|
+| อันดับ 1 | โล่รางวัลและทุนการศึกษา 10,000 บาท |
+| อันดับ 2 | โล่รางวัลและทุนการศึกษา 5,000 บาท |
+| อันดับ 3 | โล่รางวัลและทุนการศึกษา 3,000 บาท |
+
+#### 9. ค่าสมัคร
+
+| รอบการแข่งขัน | ค่าสมัครอบรมและแข่งขัน |
+|---|---|
+| รอบคัดเลือกระดับภูมิภาค | ทีมละ 800 บาท |
+| รอบชิงชนะเลิศระดับชาติ | ทีมละ 1,200 บาท |
+
+#### 10. การฝึกอบรมและการแข่งขันแบบ Virtual
+
+การฝึกอบรมและการแข่งขันในรอบคัดเลือกระดับภูมิภาคจัดทางออนไลน์ทั้งหมด โดยใช้ห้อง Zoom Meeting เป็นทั้งห้องเรียนและเวทีแข่งขัน ผู้เข้าแข่งขันจะทำงานกับหุ่นยนต์ฮิวมานอยด์จำลองผ่านเว็บเบราว์เซอร์ (Google Chrome) จึงไม่จำเป็นต้องมีหุ่นยนต์จริงในรอบนี้
+
+#### ซอฟต์แวร์ที่ใช้
+
+- **DROIDCUP IDE** ใช้สร้างและแก้ไขโปรแกรมการเคลื่อนไหวของหุ่นยนต์ โดยกำหนดมุมของข้อต่อทีละขั้น นำท่าทางมาเรียงต่อกันเป็นโปรแกรม และดูผลกับหุ่นยนต์จำลอง 3 มิติได้ทันที
+- **DROIDCUP Arena** เป็นสนามแข่งขันจำลอง เพื่อให้ผู้ใช้นำโปรแกรมที่สร้างไว้มาสั่งให้หุ่นยนต์ทำงานบนสภาพแวดล้อมเสมือนจริงตามหลักฟิสิกส์
+
+#### ลำดับกิจกรรม
+
+1. **วันฝึกอบรม** ผู้เข้าแข่งขันเข้าห้อง Zoom Meeting เพื่อเรียนรู้การใช้ DROIDCUP IDE และ DROIDCUP Arena พร้อมฝึกสร้างโปรแกรมให้หุ่นยนต์จำลอง
+2. **วันแข่งขัน** ผู้เข้าแข่งขันเข้าห้อง Zoom Meeting ซึ่งใช้เป็นเวทีแข่งขัน แล้วนำโปรแกรมของทีมไปแข่งขันใน DROIDCUP Arena
+
+#### สิ่งที่แต่ละทีมต้องเตรียม
+
+- คอมพิวเตอร์ที่ติดตั้งเว็บเบราว์เซอร์ Google Chrome
+- โปรแกรม Zoom สำหรับเข้าห้องเรียนและเวทีแข่งขัน
+- การเชื่อมต่ออินเทอร์เน็ต
+
+#### 11. ข้อกำหนดของหุ่นยนต์ในรอบชิงชนะเลิศระดับชาติ
+
+- หุ่นยนต์ต้องเป็นฮิวมานอยด์สองขา (Bipedal Humanoid) ที่เดินคล้ายมนุษย์โดยปราศจากการค้ำยัน ซึ่งอาจใช้การสลับยกเท้า เอียงเท้า และถ่ายเทจุดศูนย์ถ่วง ในการสร้างท่าทางการเคลื่อนไหว
+- หุ่นยนต์ต้องมีศีรษะ (Head) ลำตัว (Torso) แขน 2 ข้าง (Arms) และขา 2 ข้าง (Legs)
+- ความสูงของหุ่นยนต์ในท่ายืนต้องมากกว่า 30 เซนติเมตร แต่ไม่เกิน 80 เซนติเมตร
+- ฝ่าเท้า (Foot) ต้องมีความยาวไม่เกิน 20 เซนติเมตร และไม่เกินร้อยละ 50 ของความยาวขาเมื่อเหยียดตรง
+- แต่ละทีมใช้หุ่นยนต์ได้ 1 ตัว ห้ามเปลี่ยนตัวหุ่นยนต์ระหว่างการแข่งขัน และห้ามใช้หุ่นยนต์ร่วมกับทีมอื่น
+- ห้ามใช้อุปกรณ์รบกวนสัญญาณหรือเซนเซอร์ของผู้อื่น และห้ามใช้อุปกรณ์ที่อาจก่อให้เกิดความเสียหายหรืออันตรายต่อสนาม ผู้เข้าแข่งขัน หรือผู้ชม
+- หุ่นยนต์ต้องผ่านการตรวจสอบทางเทคนิค (Technical Inspection) ก่อนการแข่งขัน
+- การดำเนินการใดที่ทำให้เกิดข้อสงสัยว่าเป็นไปตามข้อกำหนดหรือไม่ ให้ถือว่าทีมนั้นจงใจฝ่าฝืนข้อกำหนด และให้ถือคำตัดสินของกรรมการเป็นที่สิ้นสุด
+
+#### 12. เกมการแข่งขัน
+
+- สนามแข่งขันปูด้วยพรมสีเขียวคล้ายสนามหญ้าเทียม และตีเส้นเป็นสนามฟุตบอลจำลอง
+- หุ่นยนต์ต้องใช้ขาเท่านั้นในการเตะลูกบอลจำลองจำนวน 3 ลูก ให้เข้าประตูอย่างสมบูรณ์โดยใช้เวลาน้อยที่สุด
+- ขนาดของสนามและประตู การนับแต้ม และการนับฟาวล์ จะประกาศในวันจัดกิจกรรม
+
+#### 13. กำหนดการ
+
+#### การอบรมและการแข่งขันระดับภูมิภาค (Online)
+
+| ภูมิภาค | วันรับสมัคร | วันจัดกิจกรรม |
+|---|---|---|
+| ภาคเหนือ | รอประกาศ | รอประกาศ |
+| ภาคตะวันออกเฉียงเหนือ | รอประกาศ | รอประกาศ |
+| ภาคกลางและภาคตะวันออก | รอประกาศ | รอประกาศ |
+| ภาคใต้ | รอประกาศ | รอประกาศ |
+
+#### การแข่งขันรอบชิงชนะเลิศระดับชาติ (On-Site)
+
+| วันที่ | สถานที่ |
+|---|---|
+| รอประกาศ | รอประกาศ |
+
+#### 14. การสมัครร่วมกิจกรรม
+
+- รอบคัดเลือกเปิดรับสมัครเยาวชนทั่วประเทศ ดูรายละเอียดที่[ประกาศรอบคัดเลือกระดับภูมิภาค](#regional)
+- รอบชิงชนะเลิศเปิดรับสมัครเยาวชนทั่วประเทศ ไม่จำเป็นต้องผ่านรอบคัดเลือก ดูรายละเอียดที่[ประกาศรอบชิงชนะเลิศระดับชาติ](#national)
+
+### ประกาศรอบคัดเลือกระดับภูมิภาค
+
+การสมัคร การตรวจสอบรายชื่อ และการเตรียมตัวสำหรับรอบ Virtual Competition
+
+#### 1. การสมัครรอบคัดเลือกระดับภูมิภาค
+
+| รายการ | รายละเอียด |
+|---|---|
+| ผู้มีสิทธิ์สมัคร | เยาวชนทั่วประเทศอายุไม่เกิน 19 ปี |
+| ช่วงเวลารับสมัคร | รอประกาศ |
+| ช่องทางการสมัคร | รอประกาศ |
+| วิธีชำระค่าสมัคร | รอประกาศ |
+
+#### 2. การตรวจสอบรายชื่อรอบคัดเลือกระดับภูมิภาค
+
+| รายการ | รายละเอียด |
+|---|---|
+| วันประกาศรายชื่อ | รอประกาศ |
+| ช่องทางตรวจสอบรายชื่อ | รอประกาศ |
+
+#### 3. การเตรียมตัวเข้าร่วมกิจกรรมรอบคัดเลือกระดับภูมิภาค
+
+| รายการ | รายละเอียด |
+|---|---|
+| วันและเวลาฝึกอบรม | รอประกาศ |
+| วันและเวลาแข่งขัน | รอประกาศ |
+| ลิงก์เข้าห้อง Zoom Meeting | รอประกาศ |
+| ลิงก์และบัญชีเข้าใช้ซอฟต์แวร์ | รอประกาศ |
+| เอกสารที่ต้องใช้ | รอประกาศ |
+
+### ประกาศรอบชิงชนะเลิศระดับชาติ
+
+การสมัคร การตรวจสอบรายชื่อ และการเตรียมตัวสำหรับรอบ Physical Competition
+
+#### 1. การสมัครรอบชิงชนะเลิศระดับชาติ
+
+| รายการ | รายละเอียด |
+|---|---|
+| ผู้มีสิทธิ์สมัคร | เยาวชนทั่วประเทศอายุไม่เกิน 19 ปี ไม่จำเป็นต้องผ่านรอบคัดเลือก |
+| ช่วงเวลารับสมัคร | รอประกาศ |
+| ช่องทางการสมัคร | รอประกาศ |
+| วิธีชำระค่าสมัคร | รอประกาศ |
+
+#### 2. การตรวจสอบรายชื่อรอบชิงชนะเลิศระดับชาติ
+
+| รายการ | รายละเอียด |
+|---|---|
+| วันประกาศรายชื่อ | รอประกาศ |
+| ช่องทางตรวจสอบรายชื่อ | รอประกาศ |
+
+#### 3. การเตรียมตัวเข้าร่วมกิจกรรมรอบชิงชนะเลิศระดับชาติ
+
+| รายการ | รายละเอียด |
+|---|---|
+| วันเตรียมความพร้อม | รอประกาศ |
+| วันเก็บคะแนนเพื่อตัดสินผล | รอประกาศ |
+| เวลาลงทะเบียนและกำหนดการแต่ละวัน | รอประกาศ |
+| เวลาตรวจสอบทางเทคนิค (Technical Inspection) | รอประกาศ |
+| สถานที่จัดกิจกรรม | รอประกาศ |
+| แผนที่และการเดินทาง | รอประกาศ |
+| อุปกรณ์และเอกสารที่ต้องใช้ | รอประกาศ |
+
+URL: https://www.tijda.org/droidcup
 
 ---
 
@@ -387,9 +622,13 @@ A learning activity covering the hardware and software used to develop automated
 
 A humanoid robot competition for young people.
 
+[View details](https://www.tijda.org/en/droidcup)
+
 #### Innovedex
 
 A robotics and artificial intelligence competition for young people.
+
+[View details](https://innovedex.com/)
 
 ### Run an activity with us
 
@@ -425,9 +664,9 @@ A distinguished person or supporter of the association, invited by resolution of
 
 | Type | Registration | Annual fee |
 |---|---|---|
-| Ordinary, yearly | 500 baht, first time only | 300 baht per year |
+| Ordinary, yearly | 500 baht | 300 baht per year |
 | Ordinary, lifetime | 2,000 baht | None |
-| Associate | 100 baht, first time only | 100 baht per year |
+| Associate | 100 baht | None |
 | Honorary | None | None |
 
 ### How to apply
@@ -466,6 +705,10 @@ There are no applicants under notice at the moment.
 
 There are no notices yet.
 
+### Association regulations
+
+The association's regulations are being prepared for publication.
+
 URL: https://www.tijda.org/en/news.html
 
 ---
@@ -484,6 +727,10 @@ Ask about membership, youth activities or working with the association.
 
 [082-342-4267](tel:+66823424267)
 
+#### Facebook
+
+[Official page of the association](https://www.facebook.com/tijda2027)
+
 #### LINE OpenChat
 
 [Join the “TIJDA” OpenChat](https://line.me/ti/g2/_3nA9PPIqDbrV9ak0yckzLw__GXYtyqULLLoyw?utm_source=invitation&utm_medium=link_copy&utm_campaign=default)
@@ -493,3 +740,226 @@ Ask about membership, youth activities or working with the association.
 65/16 Moo 6, Sampathuan Subdistrict, Nakhon Chai Si District, Nakhon Pathom, Thailand
 
 URL: https://www.tijda.org/en/contact.html
+
+---
+
+## 1st DROIDCUP Competition 2027
+
+A small humanoid robot sports competition for young people, with selection from regional to national level, held for the first time in 2027.
+
+### Project details
+
+Select a heading to show or hide its details
+
+#### 1. Project overview
+
+DROIDCUP is a training and competition programme in small humanoid robot sports. It selects young competitors aged 19 or under from regional to national level, and is held for the first time in 2027. The competition game is the football penalty kick.
+
+#### 2. Objectives
+
+- Promote learning and the development of skills in small humanoid robotics
+- Provide a humanoid robot sports competition that young people can join at regional, national and international levels
+- Build a network of cooperation among young people, educational institutions and robot developers in Thailand and abroad
+
+#### 3. Eligibility
+
+- Competitors must be aged 19 or under. This single criterion applies to every team, and there are no separate age leagues.
+- Competitors may come from any institution or organisation, or from none.
+
+#### 4. Team composition
+
+Each team consists of
+
+- Three competitors aged 19 or under
+- One team supervisor, who must be a teacher or a parent or guardian
+
+Team members, both competitors and the supervisor, may come from different institutions or organisations.
+
+#### 5. Training and competition
+
+#### Regional training and competition
+
+Held online over two days: one day of training and one day of competition. All four regions compete at the same time in the Virtual Competition format.
+
+- Northern region
+- Northeastern region
+- Central and Eastern regions
+- Southern region
+
+#### National final
+
+Held on site over two days: one day of preparation and one day of scoring to decide the results, in the Physical Competition format.
+
+#### 6. Competition formats
+
+| Format | Used in |
+|---|---|
+| Virtual Competition | Regional qualifying round |
+| Physical Competition | National final |
+
+#### 7. Medal awards
+
+Medals are awarded according to the score each team achieves, in both the regional qualifying round and the national final.
+
+| Award | Score achieved |
+|---|---|
+| Gold medal | 80–100% |
+| Silver medal | 70–79% |
+| Bronze medal | 60–69% |
+| Certificate of participation | Below 60% |
+
+#### 8. Ranking awards
+
+#### Regional qualifying round
+
+Ranked teams receive the following awards and benefits.
+
+| Rank | Award or benefit |
+|---|---|
+| 1st in each region | One droidcup-one humanoid robot kit worth 25,000 baht (4 awards in total) |
+| 1st–3rd | National final entry fee waived |
+| 1st–10th | 50% discount coupon (worth 12,500 baht) |
+| 11th–20th | 40% discount coupon (worth 10,000 baht) |
+| 21st and below | 30% discount coupon (worth 7,500 baht) |
+
+Discount coupons apply to the purchase of a droidcup-one humanoid robot kit.
+
+#### National final
+
+The top three teams receive the following.
+
+| Rank | Award |
+|---|---|
+| 1st | Trophy plaque and a 10,000 baht scholarship |
+| 2nd | Trophy plaque and a 5,000 baht scholarship |
+| 3rd | Trophy plaque and a 3,000 baht scholarship |
+
+#### 9. Entry fees
+
+| Round | Training and competition fee |
+|---|---|
+| Regional qualifying round | 800 baht per team |
+| National final | 1,200 baht per team |
+
+#### 10. Virtual training and competition
+
+Training and competition in the regional qualifying round are held entirely online, with Zoom Meeting serving as both the classroom and the competition stage. Competitors work with a simulated humanoid robot in a web browser (Google Chrome), so a physical robot is not needed in this round.
+
+#### Software
+
+- **DROIDCUP IDE** is used to create and edit the robot's movement programs. Users set the joint angles step by step, arrange the movements into a program, and see the result at once on a 3D simulated robot.
+- **DROIDCUP Arena** is a simulated competition field where users run the programs they have created to make the robot work in a realistic virtual environment based on the laws of physics.
+
+#### Order of activities
+
+1. **Training day** Competitors join the Zoom Meeting to learn how to use DROIDCUP IDE and DROIDCUP Arena, and practise creating programs for the simulated robot.
+2. **Competition day** Competitors join the Zoom Meeting, which serves as the competition stage, and enter their team's program in DROIDCUP Arena.
+
+#### What each team needs
+
+- A computer with the Google Chrome web browser
+- Zoom, to join the classroom and the competition stage
+- An internet connection
+
+#### 11. Robot requirements for the national final
+
+- The robot must be a bipedal humanoid that walks in a human-like manner without support. It may alternately lift its feet, tilt them and shift its centre of gravity to create its movements.
+- The robot must have a head, a torso, two arms and two legs.
+- Its standing height must be more than 30 cm and no more than 80 cm.
+- Each foot must be no longer than 20 cm and no longer than 50% of the length of the fully extended leg.
+- Each team may use one robot only. A robot may not be replaced during the competition or shared with another team.
+- Devices that interfere with the signals or sensors of others are prohibited, as is any device that may damage the field or cause harm to competitors or spectators.
+- The robot must pass a technical inspection before the competition.
+- Any action that raises doubt as to whether a requirement has been met will be treated as a deliberate breach by that team. The judges' decision is final.
+
+#### 12. The game
+
+- The field is covered with green carpet resembling artificial turf and marked as a model football pitch.
+- Using its legs only, the robot must kick three model balls completely into the goal in the shortest possible time.
+- The dimensions of the field and the goal, and how points and fouls are counted, will be announced on the day of the event.
+
+#### 13. Schedule
+
+#### Regional training and competition (online)
+
+| Region | Registration | Event dates |
+|---|---|---|
+| Northern | To be announced | To be announced |
+| Northeastern | To be announced | To be announced |
+| Central and Eastern | To be announced | To be announced |
+| Southern | To be announced | To be announced |
+
+#### National final (on site)
+
+| Date | Venue |
+|---|---|
+| To be announced | To be announced |
+
+#### 14. Joining the activities
+
+- The qualifying round is open to young people nationwide. See the [regional qualifying round announcement](#regional).
+- The final is open to young people nationwide, and teams do not need to have passed the qualifying round. See the [national final announcement](#national).
+
+### Regional qualifying round announcement
+
+Registration, list of names and preparation for the Virtual Competition round
+
+#### 1. Registration for the regional qualifying round
+
+| Item | Details |
+|---|---|
+| Who may register | Young people nationwide aged 19 or under |
+| Registration period | To be announced |
+| Where to register | To be announced |
+| How to pay | To be announced |
+
+#### 2. Checking the list of names for the regional qualifying round
+
+| Item | Details |
+|---|---|
+| Date the list is announced | To be announced |
+| Where to check the list | To be announced |
+
+#### 3. Preparing to take part in the regional qualifying round
+
+| Item | Details |
+|---|---|
+| Training date and time | To be announced |
+| Competition date and time | To be announced |
+| Zoom Meeting link | To be announced |
+| Software links and accounts | To be announced |
+| Required documents | To be announced |
+
+### National final announcement
+
+Registration, list of names and preparation for the Physical Competition round
+
+#### 1. Registration for the national final
+
+| Item | Details |
+|---|---|
+| Who may register | Young people nationwide aged 19 or under; passing the qualifying round is not required |
+| Registration period | To be announced |
+| Where to register | To be announced |
+| How to pay | To be announced |
+
+#### 2. Checking the list of names for the national final
+
+| Item | Details |
+|---|---|
+| Date the list is announced | To be announced |
+| Where to check the list | To be announced |
+
+#### 3. Preparing to take part in the national final
+
+| Item | Details |
+|---|---|
+| Preparation day | To be announced |
+| Scoring day to decide the results | To be announced |
+| Check-in times and daily schedule | To be announced |
+| Technical inspection times | To be announced |
+| Venue | To be announced |
+| Map and travel | To be announced |
+| Required equipment and documents | To be announced |
+
+URL: https://www.tijda.org/en/droidcup
