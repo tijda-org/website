@@ -90,10 +90,12 @@ The top three teams receive the following.
 
 ### 9. Entry fees
 
-| Round | Training and competition fee |
-|---|---|
-| Regional qualifying round | 800 baht per team |
-| National final | 1,200 baht per team |
+Training and competition fee per team
+
+| Round | Early | Standard |
+|---|---|---|
+| Regional qualifying round | 800 baht | 1,100 baht |
+| National final | 1,200 baht | 1,500 baht |
 
 ### 10. Virtual training and competition
 

@@ -10,7 +10,8 @@ collapse: closed
 | Item | Details |
 |---|---|
 | Who may register | Young people nationwide aged 19 or under |
-| Registration period | To be announced |
+| Early registration period | To be announced |
+| Standard registration period | To be announced |
 | Where to register | To be announced |
 | How to pay | To be announced |
 
